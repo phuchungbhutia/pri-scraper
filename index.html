@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PRI Scraper</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    textarea { width: 100%; height: 200px; }
+  </style>
+</head>
+<body>
+  <h1>PRI Scraper</h1>
+
+  <h2>1. Scraping</h2>
+  <input type="file" id="csvInput" accept=".csv">
+  <select id="scrapeType">
+    <option value="plan">Plan</option>
+    <option value="profile">Profile</option>
+  </select>
+  <button onclick="startScraping()">Start Scraping</button>
+
+  <h2>2. Cleaning</h2>
+  <input type="file" id="jsonInput" accept=".json">
+  <select id="cleanType">
+    <option value="plan">Plan</option>
+    <option value="profile" selected>Profile</option>
+  </select>
+  <button onclick="startCleaning()">Clean JSON to CSV</button>
+
+  <h2>Output</h2>
+  <textarea id="outputBox"></textarea>
+  <br>
+  <button onclick="downloadCSV()">Download CSV</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

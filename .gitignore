@@ -1,0 +1,20 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore generated output files
+/output/*.csv
+/data/scraped/*.json
+
+# Ignore temporary or backup files
+*.log
+*.bak
+*.tmp
+*.swp
+*.~*
+
+# Node/npm-related (if ever used locally for testing)
+node_modules/
+package-lock.json
