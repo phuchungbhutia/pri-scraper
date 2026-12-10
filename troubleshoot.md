@@ -105,6 +105,12 @@ Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
 - **Cause:** No `package.json`/test harness; the app is static files.
 - **Fix:** Zero-dependency Node harness (`node --check script.js` + `test/smoke.mjs`, which loads `script.js` in a `vm` sandbox and exercises the pure `cleanProfileData` — including the sparse-entry crash cases — plus `data/plan.csv` sanity). Wired into `.github/workflows/ci.yml` on push/PR. Browser-only paths (`DOMParser`, `fetch`, downloads) still need a manual browser check — the smoke tests honestly cover only the cleaner and syntax. **Follow-up verification (2026-12-10):** the `DOMParser` extraction path was additionally exercised end-to-end under jsdom (profile + plan HTML fixtures chained through both cleaners, 10 checks) in a throwaway harness; real-browser `fetch`/download mechanics still warrant a manual pass.
 
+### 4.4 GitHub-side deploy-pages outage: "No artifacts named github-pages were found" (2026-12-10 ~17:34Z)
+
+- **Problem:** Four consecutive `deploy.yml` runs failed at the Deploy step with `Found 0 artifact(s)` / `No artifacts named "github-pages" were found for this workflow run`, despite the Upload step succeeding and the `github-pages` artifact being visible via `GET /repos/{owner}/{repo}/actions/runs/{id}/artifacts`. The identical workflow had deployed successfully three times earlier the same day, and a diagnostic dispatch on an unrelated repo (`mlbb-database`, same action versions) failed with the identical error at the same minute.
+- **Cause:** GitHub-side incident in the artifact-metadata search `deploy-pages@v4` relies on (status page lagged — it still reported "All Systems Operational"). Not a repo/workflow defect: nothing in the workflow or site files had changed since the last green deploy.
+- **Fix:** None available repo-side — wait and re-dispatch (`gh workflow run deploy.yml --ref main`). The incident cleared within ~10 minutes; the next dispatch deployed cleanly and the live site served the new build. Lesson: when *upload* succeeds but *deploy* can't see the artifact, check a second repo before touching workflow versions.
+
 ---
 
-*Last updated 2026-12-10 alongside the proxy/extraction/guard fixes, workflow-based Pages deploy, CI smoke tests, MIT license, and README rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+*Last updated 2026-12-10 alongside the proxy/extraction/guard fixes, workflow-based Pages deploy, CI smoke tests, MIT license, the plan cleaner, and README rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*
