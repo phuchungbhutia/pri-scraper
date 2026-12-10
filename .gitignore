@@ -18,3 +18,11 @@
 # Node/npm-related (if ever used locally for testing)
 node_modules/
 package-lock.json
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Pages deploy staging dir (built by .github/workflows/deploy.yml)
+_site/
