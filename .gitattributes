@@ -1,0 +1,3 @@
+# Deterministic line endings on every platform (script.js is written with LF;
+# without this, Windows autocrlf checkouts make regenerated files look dirty).
+* text=auto eol=lf

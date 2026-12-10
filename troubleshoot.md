@@ -1,0 +1,109 @@
+# PRI Scraper — Troubleshooting
+
+Every problem that cost more than ~15 minutes to diagnose, with symptom → cause → fix.
+Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
+
+---
+
+## 1. Setup & Environment
+
+### 1.1 Scraping fails for every fresh visitor: CORS proxy returns 403
+
+- **Problem:** Step 1 completes but every entry in `{type}_raw.json` is `{ "url": ..., "error": ... }`; browser console shows `403 Forbidden` on `https://cors-anywhere.herokuapp.com/...`.
+- **Cause:** The `cors-anywhere.herokuapp.com` *demo* server is opt-in gated — each visitor must click "unlock" in their own browser before it proxies anything. As shipped, scraping was broken for anyone who had not done that ritual.
+- **Fix:** The proxy is now a named constant at the top of `script.js`:
+
+  ```js
+  const CORS_PROXY = "https://api.allorigins.win/raw?url=";
+  // fetch(CORS_PROXY + encodeURIComponent(url))
+  ```
+
+  AllOrigins needs no opt-in. Any service shaped as `PREFIX + encodeURIComponent(targetURL)` can replace it. Verify a proxy from the command line before wiring it in:
+
+  ```powershell
+  curl.exe "https://api.allorigins.win/raw?url=https%3A%2F%2Fexample.com"
+  ```
+
+  Note the privacy implication: target URLs are sent to the chosen proxy (step 1 only; step 2 cleaning never leaves the browser).
+
+### 1.2 README claimed folders and a license that didn't exist
+
+- **Problem:** The folder-structure section listed `output/`, `data/scraped/*.json`, and `LICENSE`; none existed in the tree. The License badge linked to a missing file, and the License section linked to `https://chatgpt.com/c/LICENSE`.
+- **Cause:** README was written aspirationally (and partly template-generated) without being checked against the committed tree.
+- **Fix:** README rewritten against the real tree; MIT `LICENSE` added; `output/` and `data/scraped/` documented as optional git-ignored scratch dirs; `data/profile.csv` / `data/links.csv` documented as empty templates (`data/plan.csv` is the real 205-link sample).
+
+### 1.3 `style.css` truncated mid-rule; styles duplicated inline
+
+- **Problem:** `style.css` ended abruptly at `button:hover { ba` (no closing); `index.html` carried a second inline `<style>` block duplicating body/textarea rules, so the two could drift.
+- **Cause:** Incomplete file write committed as-is; inline styles added instead of editing the stylesheet.
+- **Fix:** Completed the hover rule in `style.css`, moved the textarea height (200px) into the stylesheet, and removed the inline `<style>` block from `index.html` (single source of truth).
+
+---
+
+## 2. Runtime: Scraping & Downloading
+
+### 2.1 Scraped JSON couldn't be cleaned — the two steps never connected
+
+- **Problem:** Even when fetching worked, step 2 had nothing usable: step 1 saved `{ url, rawHtml }` placeholders (the code literally said "Use DOMParser, regex, or custom parser here"), while `cleanProfileData` consumes `{ Source_URL, Tables: [{Headers, Rows}] }`.
+- **Cause:** The HTML→Tables conversion layer was never written.
+- **Fix:** `extractTables(html, sourceUrl)` in `script.js` runs the fetched HTML through `DOMParser`, converts every `<table>` to `{ Headers: first row, Rows: remaining rows }` (cell text whitespace-normalised), and returns `{ url, Source_URL, Tables, rawHtml }`. Raw HTML is retained so table-less pages aren't lost. Extraction is best-effort: it assumes data lives in HTML tables.
+
+### 2.2 Fetch failures were silent or abortive
+
+- **Problem:** A non-OK proxy response (403/429/500) was saved as if it were page HTML; a batch page failure produced garbage tables downstream instead of a recorded error.
+- **Cause:** `response.text()` was called without checking `response.ok`.
+- **Fix:** Check `response.ok` and throw `HTTP <status>`; the per-URL `try/catch` records `{ url, error }` and the batch continues with the next URL.
+
+### 2.3 CSV parsing assumed a pristine header + first column
+
+- **Problem:** `lines.slice(1).map(l => l.split(",")[0])` kept blank lines, stray whitespace, a possible BOM, and any non-URL text as "URLs" to fetch.
+- **Cause:** Naive split without validation.
+- **Fix:** Strip BOM, split on `/\r?\n/`, trim the first column, and keep only values matching `/^https?:\/\//i`. Documented format: header row + URLs in column 1 (`data/plan.csv` follows it).
+
+---
+
+## 3. Runtime: Cleaning
+
+### 3.1 "Plan" cleaning produced an empty file with no explanation
+
+- **Problem:** Selecting type **Plan** in step 2 left the output box empty and **Download CSV** saved an empty file.
+- **Cause:** `startCleaning` had `type === "profile" ? cleanProfileData(json) : ""` — plan cleaning was never implemented, and the empty string was indistinguishable from an empty result.
+- **Fix:** Non-profile types now put an explicit "not implemented yet" notice in the output box and clear `window.cleanedCSV`; `downloadCSV()` alerts when there is nothing cleaned yet instead of downloading an empty file. Implementing a plan cleaner remains future work.
+
+### 3.2 Cleaner crashed on sparse real-world JSON
+
+- **Problem:** `TypeError` when a table lacked `Headers` (`t.Headers[0]`), when an entry had `url` but no `Source_URL` (`.replace` on `undefined`), or when a cell value was numeric/null.
+- **Cause:** Direct property access on optional fields, no coercion before string methods.
+- **Fix:** Guards throughout `cleanProfileData`: `String(t?.Headers?.[0] ?? "")`, `entry.Source_URL || entry.url || ""`, `String(... ?? "")` coercions in `extract`/`formatName`/`getAttractions`/row serialisation. Covered by a sparse-entry fixture in `test/smoke.mjs`.
+
+### 3.3 Invalid JSON upload threw an uncaught error
+
+- **Problem:** Uploading a non-JSON `.json` file crashed the handler with `SyntaxError` and no user feedback.
+- **Cause:** `JSON.parse` outside any `try/catch`.
+- **Fix:** Wrapped parse in `try/catch` → `alert("Could not parse JSON: ...")`.
+
+---
+
+## 4. Publishing & Repo
+
+### 4.1 Pages deploy workflow was stale and never the active build
+
+- **Problem:** `deploy.yml` pinned `upload-pages-artifact@v2` / `deploy-pages@v2` (v2 artifact actions were shut down by GitHub), while the repo's Pages build type was `legacy` (branch `/` deploy) — so the workflow was decorative and no runs were visible.
+- **Cause:** Workflow authored once in 2025 and never updated; Pages later (re)configured to legacy branch builds.
+- **Fix:** Pages build type switched to `workflow` (`gh api -X PUT repos/phuchungbhutia/pri-scraper/pages -f build_type=workflow`); `deploy.yml` modernised to `checkout@v4` / `configure-pages@v4` / `upload-pages-artifact@v3` / `deploy-pages@v4`, staging only public files into `_site/` (no `.github/` in the artifact), plus `workflow_dispatch` for manual redeploys. Verified with a dispatched run + live fetch of the new `script.js`.
+
+### 4.2 "100% offline-capable and privacy-friendly" was false for step 1
+
+- **Problem:** README advertised full offline capability, but scraping *requires* network fetches through a third-party CORS proxy (target URLs leave the machine).
+- **Cause:** Marketing copy never reconciled with the architecture.
+- **Fix:** README now states precisely: cleaning is fully offline; scraping sends target URLs to the configured proxy. Plumbing the proxy choice centrally (`CORS_PROXY`) keeps that surface auditable in one line.
+
+### 4.3 No automated check existed for a browser-only app
+
+- **Problem:** A JS syntax error or cleaner regression could only be caught by manually opening the page.
+- **Cause:** No `package.json`/test harness; the app is static files.
+- **Fix:** Zero-dependency Node harness (`node --check script.js` + `test/smoke.mjs`, which loads `script.js` in a `vm` sandbox and exercises the pure `cleanProfileData` — including the sparse-entry crash cases — plus `data/plan.csv` sanity). Wired into `.github/workflows/ci.yml` on push/PR. Browser-only paths (`DOMParser`, `fetch`, downloads) still need a manual browser check — the smoke tests honestly cover only the cleaner and syntax.
+
+---
+
+*Last updated 2026-12-10 alongside the proxy/extraction/guard fixes, workflow-based Pages deploy, CI smoke tests, MIT license, and README rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*
