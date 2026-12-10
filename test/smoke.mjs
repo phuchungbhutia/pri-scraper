@@ -40,6 +40,22 @@ check((csv.match(/View point/g) || []).length === 1, 'duplicate GP attractions d
 const sparse = sandbox.cleanProfileData([{ url: 'https://x.example/p', Tables: [{ Rows: [] }] }]);
 check(sparse.split('\n').length === 2 && sparse.includes('https://x.example/p'), 'missing Source_URL falls back to url; missing Headers tolerated');
 
+// Plan cleaner: generic label/value flattening (union of labels, first-seen order).
+check(typeof sandbox.cleanPlanData === 'function', 'script.js defines cleanPlanData');
+const planFixture = [
+  { Source_URL: 'https://egramswaraj.gov.in/plan?p=1', Tables: [{ Headers: ['Plan Details'], Rows: [['GP Name', 'Example GP'], ['Plan Year', '2024-2025'], ['Total Cost', '1,00,000'], ['Plan Year', '2099-2100']] }] },
+  { url: 'https://egramswaraj.gov.in/plan?p=2', Tables: [{ Headers: ['Plan Details'], Rows: [['Plan Year', '2024-2025'], ['Sector', 'Water & Sanitation']] }] },
+  { Source_URL: 'https://egramswaraj.gov.in/plan?p=3' },
+];
+const planCsv = sandbox.cleanPlanData(planFixture);
+const planLines = planCsv.split('\n');
+check(planLines[0] === '"Source","GP Name","Plan Year","Total Cost","Sector"', 'plan header is the label union in first-seen order');
+check(planLines.length === 4, 'one plan row per fixture entry (incl. table-less entry)');
+check(planLines[1].includes('"1,00,000"') && planLines[1].endsWith('""'), 'plan values CSV-escaped; missing label -> empty cell');
+check(!planCsv.includes('2099-2100'), 'repeated label keeps its first value');
+check(planLines[2].startsWith('"https://egramswaraj.gov.in/plan?p=2"') && planLines[2].includes('"Water & Sanitation"'), 'plan source falls back to url; later labels appended');
+check(planLines[3] === '"https://egramswaraj.gov.in/plan?p=3","","","",""', 'table-less entry yields source-only row');
+
 // Sample data sanity: plan.csv has a "link" header and only http(s) data rows.
 const plan = fs.readFileSync(path.join(ROOT, 'data', 'plan.csv'), 'utf-8').replace(/^\uFEFF/, '').split(/\r?\n/).filter(l => l.trim());
 check(plan[0].trim() === 'link', 'data/plan.csv starts with the "link" header');

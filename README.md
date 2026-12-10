@@ -43,7 +43,7 @@ Panchayat plan/profile information on eGramSwaraj lives behind individual portal
 | Step | Input | Output | Implemented in |
 | --- | --- | --- | --- |
 | **1. Scraping** | CSV with a header row and portal URLs in the first column | `{plan\|profile}_raw.json` — per URL: extracted HTML tables (`Tables`), source URL, raw HTML, or an error entry | `startScraping()` + `extractTables()` in `script.js` |
-| **2. Cleaning** | Tables-shaped JSON from step 1 (or any export in the same `{Tables}` shape — see Tutorials) | 15-column profile CSV (Sarpanch/Secretary/Office/Other fields), downloadable | `startCleaning()` + `cleanProfileData()` in `script.js` |
+| **2. Cleaning** | Tables-shaped JSON from step 1 (or any export in the same `{Tables}` shape — see Tutorials) | Profile: 15-column CSV (Sarpanch/Secretary/Office/Other). Plan: flattened label/value CSV (union of table labels as columns). Downloadable | `startCleaning()` + `cleanProfileData()` / `cleanPlanData()` in `script.js` |
 
 Step 2 (cleaning) runs fully offline in the browser. Step 1 needs internet access and fetches each target page through a CORS proxy (default AllOrigins, changeable via the `CORS_PROXY` constant) — the target URL is sent to that proxy, so pick one you trust.
 
@@ -52,13 +52,13 @@ Sample input: `data/plan.csv` contains 205 real eGramSwaraj GPDP-plan links (hea
 ## Features
 
 - **CSV → raw JSON scraping** — upload a link CSV; each URL is fetched through the configured CORS proxy and its HTML tables are extracted with `DOMParser` into `{ Headers, Rows }` tables (best-effort; raw HTML is preserved alongside).
-- **JSON → cleaned CSV** — profile cleaning maps Sarpanch, Secretary, Office, and Other tables into 15 columns (names title-cased, address lines combined with "Not Available" dropped, duplicate GP attractions de-duplicated, CSV-escaped).
+- **JSON → cleaned CSV** — profile cleaning maps Sarpanch, Secretary, Office, and Other tables into 15 columns (names title-cased, address lines combined with "Not Available" dropped, duplicate GP attractions de-duplicated, CSV-escaped). Plan cleaning flattens each entry's label/value pairs into columns (union of labels, first-seen order) since GPDP plan pages don't share the profile layout.
 - **Transparent failures** — per-URL fetch errors are recorded in the output JSON instead of aborting the batch; invalid JSON uploads and empty downloads alert instead of failing silently.
 - **Sample data included** — `data/plan.csv` (205 links) for immediate trying-out.
 - **Zero-dependency CI** — `node --check` plus `test/smoke.mjs` (cleaner fixture tests + sample-data sanity) on every push/PR; no `package.json` needed.
 - **Workflow-based GitHub Pages** — pushes to `main` stage a minimal `_site/` (page, script, styles, sample CSVs) and deploy.
 
-Known limits, stated plainly: **Plan cleaning is not implemented yet** (selecting Plan in step 2 shows a notice instead of an empty file), and table extraction assumes the target page presents data in HTML `<table>` elements — pages that don't will yield empty `Tables` (raw HTML is still saved for manual follow-up).
+Known limits, stated plainly: table extraction assumes the target page presents data in HTML `<table>` elements — pages that don't will yield empty `Tables` (raw HTML is still saved for manual follow-up) — and Plan cleaning is generic label/value flattening rather than a fixed GPDP schema (portal plan pages vary), so expect some housekeeping columns on heterogeneous batches.
 
 ## Tech Stack
 
@@ -144,8 +144,9 @@ Every push/PR also runs `.github/workflows/ci.yml` (syntax check + smoke tests).
 | --- | --- | --- |
 | `startScraping()` (`script.js`) | Fetch every URL from the uploaded CSV through `CORS_PROXY` | CSV file → downloads `{type}_raw.json`; per-URL errors recorded, batch continues |
 | `extractTables(html, url)` (`script.js`) | Best-effort HTML → Tables conversion | HTML string → `{ url, Source_URL, Tables: [{Headers, Rows}], rawHtml }` |
-| `startCleaning()` (`script.js`) | Parse uploaded JSON, dispatch to the profile cleaner | JSON file → cleaned CSV in the output box (`window.cleanedCSV`) |
+| `startCleaning()` (`script.js`) | Parse uploaded JSON, dispatch to the profile/plan cleaner | JSON file → cleaned CSV in the output box (`window.cleanedCSV`) |
 | `cleanProfileData(data)` (`script.js`) | Map Tables-shaped entries to the 15-column profile CSV | `[{Source_URL/url, Tables[]}]` → CSV text (header + one row per entry) |
+| `cleanPlanData(data)` (`script.js`) | Generic plan cleaner: flatten label/value pairs into union-of-labels columns (first-seen order, first value wins) | `[{Source_URL/url, Tables[]}]` → CSV text (header + one row per entry) |
 | `downloadCSV()` (`script.js`) | Save the cleaned CSV | `window.cleanedCSV` → `cleaned_output.csv` download |
 | `test/smoke.mjs` | Zero-dep tests: cleaner fixtures + `data/plan.csv` sanity | Run with `node test/smoke.mjs`; exits non-zero on failure |
 | `CORS_PROXY` constant (`script.js`) | Proxy prefix for step 1 fetches | Default `https://api.allorigins.win/raw?url=`; change to any equivalent proxy |
@@ -225,7 +226,7 @@ Distributed under the [MIT License](LICENSE). eGramSwaraj/Panchayat data itself 
 - [x] All meta-prompt sections present in order (title/tagline, badges, repo + live URLs, TOC, overview, features, tech stack, real file tree, prerequisites, quick start, deployment workflow, scripts reference, commit commands/convention, tutorials, resources, GitHub stats, contributing, license, contact, acknowledgments).
 - [x] Badges resolve: CI badge (workflow exists), live-site/license/stars/forks/issues/PR shields, pin card.
 - [x] Commands copied from the actual repo (`node --check script.js`, `node test/smoke.mjs`, workflow names); sample size verified against `data/plan.csv` (205 links) on 2026-12-10.
-- [x] Assumptions stated: MIT license added (none existed; README badge previously linked to a missing file); Pages switched from legacy branch builds to workflow deploys; scraping requires a third-party CORS proxy (target URLs leave the browser via that proxy) — the old "100% offline-capable" claim was corrected (only cleaning is offline); **Plan cleaning is not implemented** and table extraction is best-effort — both documented instead of implied; browser-only paths (`DOMParser`, `fetch`, downloads) are not covered by the Node smoke tests and need a manual browser check.
+- [x] Assumptions stated: MIT license added (none existed; README badge previously linked to a missing file); Pages switched from legacy branch builds to workflow deploys; scraping requires a third-party CORS proxy (target URLs leave the browser via that proxy) — the old "100% offline-capable" claim was corrected (only cleaning is offline); Plan cleaning is implemented as generic label/value flattening (`cleanPlanData`) because GPDP plan pages have no single fixed layout to target, and table extraction is best-effort; the `DOMParser` extraction → cleaner chain was additionally verified under jsdom (10 checks, throwaway harness), while real-browser `fetch`/download mechanics still warrant one manual pass.
 - [x] No vendored `skills/` (this repo's workflow doesn't use agent skills).
 
 </details>

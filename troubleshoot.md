@@ -69,6 +69,7 @@ Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
 - **Problem:** Selecting type **Plan** in step 2 left the output box empty and **Download CSV** saved an empty file.
 - **Cause:** `startCleaning` had `type === "profile" ? cleanProfileData(json) : ""` — plan cleaning was never implemented, and the empty string was indistinguishable from an empty result.
 - **Fix:** Non-profile types now put an explicit "not implemented yet" notice in the output box and clear `window.cleanedCSV`; `downloadCSV()` alerts when there is nothing cleaned yet instead of downloading an empty file. Implementing a plan cleaner remains future work.
+- **Update (same day):** Plan cleaning was then implemented generically as `cleanPlanData` — every label/value pair across an entry's tables is flattened into union-of-labels columns (first-seen order, first value wins on repeats, CSV-escaped), since GPDP plan pages have no fixed layout to target. Covered by fixtures in `test/smoke.mjs` (incl. table-less entries and repeated labels), and the HTML→extract→clean chain for both types was verified under jsdom.
 
 ### 3.2 Cleaner crashed on sparse real-world JSON
 
@@ -102,7 +103,7 @@ Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
 
 - **Problem:** A JS syntax error or cleaner regression could only be caught by manually opening the page.
 - **Cause:** No `package.json`/test harness; the app is static files.
-- **Fix:** Zero-dependency Node harness (`node --check script.js` + `test/smoke.mjs`, which loads `script.js` in a `vm` sandbox and exercises the pure `cleanProfileData` — including the sparse-entry crash cases — plus `data/plan.csv` sanity). Wired into `.github/workflows/ci.yml` on push/PR. Browser-only paths (`DOMParser`, `fetch`, downloads) still need a manual browser check — the smoke tests honestly cover only the cleaner and syntax.
+- **Fix:** Zero-dependency Node harness (`node --check script.js` + `test/smoke.mjs`, which loads `script.js` in a `vm` sandbox and exercises the pure `cleanProfileData` — including the sparse-entry crash cases — plus `data/plan.csv` sanity). Wired into `.github/workflows/ci.yml` on push/PR. Browser-only paths (`DOMParser`, `fetch`, downloads) still need a manual browser check — the smoke tests honestly cover only the cleaner and syntax. **Follow-up verification (2026-12-10):** the `DOMParser` extraction path was additionally exercised end-to-end under jsdom (profile + plan HTML fixtures chained through both cleaners, 10 checks) in a throwaway harness; real-browser `fetch`/download mechanics still warrant a manual pass.
 
 ---
 

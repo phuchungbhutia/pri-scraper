@@ -71,14 +71,7 @@ function extractTables(html, sourceUrl) {
       } catch (err) {
         return alert(`Could not parse JSON: ${err.message}`);
       }
-      if (type !== "profile") {
-        // Plan cleaning is not implemented yet — say so instead of emitting an empty CSV.
-        document.getElementById("outputBox").value =
-          "Plan cleaning is not implemented yet. Use Profile cleaning with Tables-shaped JSON (see README).";
-        window.cleanedCSV = "";
-        return;
-      }
-      const cleaned = cleanProfileData(json);
+      const cleaned = type === "profile" ? cleanProfileData(json) : cleanPlanData(json);
       document.getElementById("outputBox").value = cleaned;
       window.cleanedCSV = cleaned;
     };
@@ -135,6 +128,37 @@ function extractTables(html, sourceUrl) {
       ];
 
       rows.push(row.map(c => `"${String(c ?? "").replace(/"/g, '""')}"`).join(","));
+    });
+
+    return rows.join("\n");
+  }
+
+  // Generic plan cleaner: GPDP plan pages don't follow the profile layout, so
+  // instead of fixed columns we flatten every label/value pair from the
+  // entry's tables into columns (union of labels, first-seen order). Repeated
+  // labels keep their first value; labels missing from an entry become empty
+  // cells. Pair rows are [label, value] — the same shape extractTables emits.
+  function cleanPlanData(data) {
+    const labels = [];
+    const seen = new Set();
+    const esc = c => `"${String(c ?? "").replace(/"/g, '""')}"`;
+
+    const entries = (data || []).map(entry => {
+      const values = new Map();
+      (entry?.Tables || []).forEach(table => {
+        (table?.Rows || []).forEach(r => {
+          const label = String(r?.[0] ?? "").trim();
+          if (!label || values.has(label)) return;
+          values.set(label, String(r?.[1] ?? ""));
+          if (!seen.has(label)) { seen.add(label); labels.push(label); }
+        });
+      });
+      return { source: entry?.Source_URL || entry?.url || "", values };
+    });
+
+    const rows = [["Source", ...labels].map(esc).join(",")];
+    entries.forEach(e => {
+      rows.push([e.source, ...labels.map(l => e.values.get(l) ?? "")].map(esc).join(","));
     });
 
     return rows.join("\n");
