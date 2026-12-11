@@ -684,6 +684,18 @@ def main():
     os.makedirs(DOCDATA, exist_ok=True)
     units = load_units()
 
+    # A fresh clone has no data/raw/ (it is gitignored, regenerable). Refuse to
+    # run rather than overwriting the committed dashboard dataset with empties.
+    has_raw = bool(glob.glob(os.path.join(RAW, "recexp-*.json"))
+                   or glob.glob(os.path.join(RAW, "plan-*.html"))
+                   or glob.glob(os.path.join(RAW, "profile-*.html"))
+                   or os.path.isdir(AO_RAW))
+    if not has_raw:
+        print("No raw data in data/raw/ - nothing to build. Run "
+              "scraper/fetch_egram.py and scraper/fetch_auditonline.py first. "
+              "(The committed dashboard dataset was left untouched.)")
+        return
+
     accounts = parse_recexp(units)
     print(f"accounts rows: {len(accounts)}")
 
