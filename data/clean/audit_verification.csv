@@ -1,0 +1,6 @@
+fin_year,ok,gps_audited,gps_pending,gps_registered,coverage_complete,zp_audit_reports,zp_registered,zp_matches_stored
+2022-2023,True,186,13,199,True,6,6,True
+2023-2024,True,199,0,199,True,6,6,True
+2024-2025,True,199,0,199,True,6,6,True
+2025-2026,True,109,90,199,True,6,6,True
+2026-2027,True,0,199,199,True,0,6,True

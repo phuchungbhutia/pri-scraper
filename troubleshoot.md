@@ -113,4 +113,61 @@ Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
 
 ---
 
-*Last updated 2026-12-10 alongside the proxy/extraction/guard fixes, workflow-based Pages deploy, CI smoke tests, MIT license, the plan cleaner, and README rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+## 5. Audit Pipeline & AuditOnline (2026-12-11)
+
+### 5.1 GPDP plan page returned HTTP 400 without a plan_code
+
+- **Problem:** Plan pages for units missing a `plan_code` were skipped entirely ("no code, no plan").
+- **Cause:** The portal rejects requests that *omit* the `plan_code` parameter, but accepts it empty.
+- **Fix:** Always send `plan_code=` (empty when unknown): `approveactionforgpdp.do?gp_code=…&planyrflg=…&state_code=11&plan_code=&local_body_typ_cd=3`. Verified live for GP and ZP units; the fetcher no longer needs discovered plan codes.
+
+### 5.2 eGramSwaraj accounts feed has no per-unit filter
+
+- **Problem:** The "Accounts" button opened raw district-wide, scheme-wise JSON, not the unit's own figures.
+- **Cause:** Probed `bpCode`, `gpCode`, `localBodyCode`, `lbc` on `recExpVpNew` - every extra LGD parameter is ignored; only `districtCode` + `schemeCode` filter.
+- **Fix:** The dashboard's Accounts action now filters its own Unit Ledger by LGD code + FY; the raw district JSON is kept as a secondary "JSON" pill for provenance, and the section note explains why.
+
+### 5.3 AuditOnline summary pages are bot-guarded, but drill-down JSON is public
+
+- **Problem:** `gpLevelAuditStatusReport.htm` POST returned a 3 KB challenge page from plain requests (and the API returned `{}`).
+- **Cause:** Bot protection on the rendered summary page / its API.
+- **Fix:** The drill-down endpoint `gpLevelDataForExcelDownload.htm?stateCode=11&auditYear=…&zpCode=…&lbtc=3&type=…` is reachable from a plain warmed `requests` session (Referer set). `fetch_auditonline.py` uses only that, storing `[]` for empty results so "no rows" is distinguishable from "not fetched".
+
+### 5.5 ZP rows returned `{}` from the GP-tier API
+
+- **Problem:** `lbtc=1/2/4` returned empty for Sikkim, so the ZP register was missing.
+- **Cause:** Zilla Panchayat data has a separate Angular report, not the GP tier endpoint.
+- **Fix:** `dpWithAuditReportGeneratedDetailByState.htm?year=…&stateCode=11` returns the 6 ZPs with audit period, schedule dates, schemes and report count. Stored under `data/raw/auditonline/<FY>/zp/audit_reports.json`; ZPs absent from the list are recorded as Pending.
+
+### 5.6 "90 pending" for FY 2025-26 looked wrong
+
+- **Problem:** The audit card showed 109 audited / 90 pending for 2025-26 when it "should be all completed".
+- **Cause:** Verified against AuditOnline's own district summary: 2024-25 is complete (199/199, 0 pending), but 2025-26 genuinely has 90 GPs still awaiting audit (Gangtok 4, Mangan 11, Namchi 31, Gyalshing 21, Pakyong 18, Soreng 5). Audits finish in the following year.
+- **Fix:** None needed - the dashboard keeps the portal's honest status. The "Pending" filter and badge make the in-progress year explicit.
+
+### 5.7 eGramSwaraj "reflects" AuditOnline data - how it was verified
+
+- **Problem:** The task asked to re-verify all years "from both portals", but eGramSwaraj's GP/plan pages contain no audit-status fields (only incidental "audit fee" activity text).
+- **Cause:** eGramSwaraj does not store audit status itself; its audit-report pages call AuditOnline APIs (`auditReportGeneratedReport.service.js` fetches `auditonline.gov.in/...`).
+- **Fix:** `verify_audit_sources.py` re-fetches AuditOnline for every year and asserts (1) stored lists equal live lists, (2) audited + pending covers all 199 GPs exactly once, (3) the ZP register matches. All 5 years PASS. Its output (`docs/data/audit_verification.json`) documents the check.
+
+### 5.8 PowerShell `Select-Object -First N` truncated a running fetch
+
+- **Problem:** A fetch command piped into `Select-Object -First 12` exited with code 1 midway.
+- **Cause:** PowerShell stops the upstream native command when the downstream cmdlet has enough objects (broken pipe).
+- **Fix:** Never truncate native command output with `Select-Object -First`; redirect to a file or let it run fully.
+
+### 5.9 Refresh needed a GitHub token in the browser
+
+- **Problem:** One-click refresh required pasting a fine-grained token, stored in `localStorage`.
+- **Cause:** `workflow_dispatch` is an authenticated GitHub API call and the dashboard is static.
+- **Fix:** Optional Cloudflare Worker proxy (`proxy/worker.js`) holds `GH_TOKEN` server-side; the dashboard calls it with no token. Rate limiting via optional KV (5/IP/hour, 20/day) and the workflow's concurrency group. Scheduled weekly updates work with no token at all.
+
+### 5.10 `data/raw/` excluded from git
+
+- **Problem:** Raw portal pages were ~90+ MB of regenerable downloads.
+- **Fix:** `.gitignore` now excludes `data/raw/`; the clean CSVs, SQLite DB and dashboard JSON remain versioned, and the weekly workflow re-fetches raw data as needed.
+
+---
+
+*Last updated 2026-12-11 alongside the multi-year audit pipeline (GP + ZP), AuditOnline integration and verification, tokenless refresh proxy, and the dashboard-as-root rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*

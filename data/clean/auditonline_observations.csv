@@ -1,0 +1,1803 @@
+unit_id,fin_year,type,scheme,category,sub_category,severity,count
+254710,2022-2023,LowRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254781,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254710,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254710,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254780,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254780,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254780,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254717,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254717,2022-2023,ModerateRisk,SFC,11- Non Production of Records,Others,Moderate Risk,1
+254717,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+276337,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+276337,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+257847,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+257847,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+257847,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254738,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254738,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254738,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254747,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+254747,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+257846,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+257846,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+257846,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+257833,2022-2023,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+257833,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254764,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Improper maintenance of Cash Book,Moderate Risk,1
+254764,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254764,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254773,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254773,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254773,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254781,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254781,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,2
+257845,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+257845,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+257845,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254830,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254830,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254830,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Other,Moderate Risk,1
+254797,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254797,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254797,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254801,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254801,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254801,2022-2023,ModerateRisk,14FC,09 - Violation of Rules,Others,Moderate Risk,1
+254801,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254803,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254803,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254803,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254805,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254805,2022-2023,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254805,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254846,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254846,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254846,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254819,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254819,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254819,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254820,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254820,2022-2023,ModerateRisk,SFC,11- Non Production of Records,Others,Moderate Risk,1
+254820,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254833,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254833,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254833,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254833,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254860,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254860,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Others,Moderate Risk,1
+254860,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254710,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254710,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254710,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254780,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254780,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254780,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254717,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254717,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254717,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+276337,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+276337,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+257847,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+257847,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+257847,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254738,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254738,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254738,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254747,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254747,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+257846,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+257846,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+257846,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+257833,2022-2023,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+257833,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254764,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Improper maintenance of Cash Book,,1
+254764,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254764,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254773,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254773,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254773,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254781,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254781,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,2
+257845,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+257845,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+257845,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254830,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254830,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254830,2022-2023,ObsInReport,15FC,11- Non Production of Records,Other,,1
+254797,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254797,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254797,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254801,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254801,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254801,2022-2023,ObsInReport,14FC,09 - Violation of Rules,Others,,1
+254801,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254803,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254803,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254803,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254805,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254805,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254805,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254846,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254846,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254846,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254819,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254819,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254819,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254820,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254820,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254820,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254833,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254833,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254833,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254833,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254860,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254860,2022-2023,ObsInReport,15FC,11- Non Production of Records,Others,,1
+254860,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254713,2022-2023,LowRisk,15FC,11- Non Production of Records,Others,Low Risk,1
+254713,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254742,2022-2023,LowRisk,15FC,11- Non Production of Records,Files not produced,Low Risk,1
+254742,2022-2023,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+276335,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+276335,2022-2023,LowRisk,15FC,11- Non Production of Records,Files not produced,Low Risk,1
+254756,2022-2023,LowRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Low Risk,1
+254756,2022-2023,LowRisk,15FC,09 - Violation of Rules,Payment made without voucher,Low Risk,1
+254756,2022-2023,LowRisk,14FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,Low Risk,1
+254756,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254760,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254776,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254776,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254784,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254784,2022-2023,LowRisk,15FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,Low Risk,1
+254790,2022-2023,LowRisk,15FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,Low Risk,1
+254800,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254808,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254816,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254858,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254859,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254741,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254741,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254750,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254751,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+276335,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254760,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254765,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Other,Moderate Risk,1
+254853,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254853,2022-2023,ModerateRisk,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,Moderate Risk,1
+254782,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254782,2022-2023,ModerateRisk,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,Moderate Risk,1
+254793,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254793,2022-2023,ModerateRisk,15FC,10 - Non remittance of deductions recoveries,GST not Remitted or Partly Remitted,Moderate Risk,1
+254800,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254808,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,GST / IT / Labour Welfare Fund - not deducted,Moderate Risk,1
+254813,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254813,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Others,Moderate Risk,1
+254816,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254827,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254826,2022-2023,ModerateRisk,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,Moderate Risk,1
+254826,2022-2023,ModerateRisk,15FC,20 - Irregularities,irregularities of completed work,Moderate Risk,1
+257850,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+257850,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254855,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+254858,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254713,2022-2023,ObsInReport,15FC,11- Non Production of Records,Others,,1
+254713,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254859,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254741,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254741,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254742,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254742,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254750,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254751,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+276335,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+276335,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+276335,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254756,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254756,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Payment made without voucher,,1
+254756,2022-2023,ObsInReport,14FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,,1
+254756,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254760,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254760,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254765,2022-2023,ObsInReport,15FC,11- Non Production of Records,Other,,1
+254853,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254853,2022-2023,ObsInReport,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,,1
+254776,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254776,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254782,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254782,2022-2023,ObsInReport,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,,1
+254784,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254784,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,,1
+254790,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,Others not remitted or partly remitted,,1
+254793,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254793,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,GST not Remitted or Partly Remitted,,1
+254800,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254800,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254808,2022-2023,ObsInReport,15FC,09 - Violation of Rules,GST / IT / Labour Welfare Fund - not deducted,,1
+254808,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254813,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254813,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Others,,1
+254816,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254816,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254827,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254826,2022-2023,ObsInReport,15FC,13 - Excess Payments,Excess payment on stationeries and other office expenses,,1
+254826,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+257850,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+257850,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254855,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254858,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254858,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254714,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254715,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254716,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254716,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254719,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254726,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254729,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+257853,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254779,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254746,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254746,2022-2023,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254746,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254758,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254754,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254757,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254757,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254766,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254775,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254783,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254783,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254785,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254785,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254788,2022-2023,LowRisk,15FC,09 - Violation of Rules,Other,Low Risk,1
+254792,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254794,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254796,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254798,2022-2023,LowRisk,Others,04 - Non Utilization of Grants before lapsable date,Unspent balances of grants not refunded to the State Funds,Low Risk,1
+254798,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254798,2022-2023,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254799,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254802,2022-2023,LowRisk,15FC,11- Non Production of Records,Not providing files,Low Risk,1
+254802,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254811,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254817,2022-2023,LowRisk,15FC,11- Non Production of Records,Files not produced,Low Risk,1
+254817,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254823,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254835,2022-2023,LowRisk,15FC,09 - Violation of Rules,Procedural Lapses,Low Risk,1
+254836,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254836,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254815,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,2
+254839,2022-2023,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Low Risk,1
+254839,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254843,2022-2023,LowRisk,15FC,09 - Violation of Rules,Payment made without voucher,Low Risk,1
+254844,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254844,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254848,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254854,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254857,2022-2023,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254857,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254857,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254862,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254862,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254864,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254866,2022-2023,LowRisk,15FC,10 - Non remittance of deductions recoveries,GST not Remitted or Partly Remitted,Low Risk,1
+254866,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,2
+254711,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254711,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254715,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254715,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+276342,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+276342,2022-2023,ModerateRisk,14FC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254729,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+257853,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254779,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254778,2022-2023,ModerateRisk,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,Moderate Risk,1
+254778,2022-2023,ModerateRisk,SFC,11- Non Production of Records,Others,Moderate Risk,1
+254758,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254769,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254769,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254772,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254772,2022-2023,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+257852,2022-2023,ModerateRisk,SFC,11- Non Production of Records,Others,Moderate Risk,1
+257852,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254771,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254788,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254792,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254799,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254835,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254843,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254854,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254856,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254856,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254861,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254862,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254864,2022-2023,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254711,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254711,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254714,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254715,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254715,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254715,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254716,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254716,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+276342,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+276342,2022-2023,ObsInReport,14FC,20 - Irregularities,Other Irregularities not covered above,,1
+254719,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254726,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254729,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254729,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+257853,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+257853,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254779,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254779,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254746,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254746,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254746,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254778,2022-2023,ObsInReport,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254778,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254758,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254758,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254754,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254757,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254757,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254766,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254769,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254769,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254772,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254772,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254775,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+257852,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+257852,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254783,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254783,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254771,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254785,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254785,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254788,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254788,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254792,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254792,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254794,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254796,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254798,2022-2023,ObsInReport,Others,04 - Non Utilization of Grants before lapsable date,Unspent balances of grants not refunded to the State Funds,,1
+254798,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254798,2022-2023,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254799,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254799,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254802,2022-2023,ObsInReport,15FC,11- Non Production of Records,Not providing files,,1
+254802,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254811,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254817,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254817,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254823,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254835,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254835,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254836,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254836,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254815,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,2
+254839,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254839,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254843,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254843,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Payment made without voucher,,1
+254844,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254844,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254848,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254854,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254854,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254856,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254856,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254857,2022-2023,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254857,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254857,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254861,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254862,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254862,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254862,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254864,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,2
+254866,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,GST not Remitted or Partly Remitted,,1
+254866,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,2
+300088,2022-2023,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+300093,2022-2023,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+300187,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300189,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300194,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300196,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254709,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254718,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254730,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254731,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254733,2022-2023,LowRisk,Others,09 - Violation of Rules,Others,Low Risk,1
+254733,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254737,2022-2023,LowRisk,15FC,09 - Violation of Rules,Other,Low Risk,1
+254737,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254739,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254744,2022-2023,LowRisk,15FC,11- Non Production of Records,Files not produced,Low Risk,1
+254851,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254851,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254770,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254774,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+276336,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+276336,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254824,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254825,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254832,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254867,2022-2023,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254868,2022-2023,LowRisk,SFC,11- Non Production of Records,Others,Low Risk,1
+254712,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254724,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254724,2022-2023,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+254730,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254731,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254740,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254740,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Moderate Risk,1
+254755,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254770,2022-2023,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+254791,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+257848,2022-2023,ModerateRisk,15FC,13 - Excess Payments,Other,Moderate Risk,1
+276338,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+276338,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Payment made without voucher,Moderate Risk,1
+254868,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254869,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254709,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254718,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254712,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254724,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254724,2022-2023,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254730,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254730,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254731,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254731,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254733,2022-2023,ObsInReport,Others,09 - Violation of Rules,Others,,1
+254733,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254737,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254737,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254739,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254740,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254740,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254744,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254851,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254851,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254755,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254770,2022-2023,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254770,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254791,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254774,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+257848,2022-2023,ObsInReport,15FC,13 - Excess Payments,Other,,1
+276336,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+276336,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254824,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254825,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254832,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+276338,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+276338,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Payment made without voucher,,1
+254867,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254868,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254868,2022-2023,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254869,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+300082,2022-2023,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+300089,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300094,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300095,2022-2023,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300100,2022-2023,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+254727,2022-2023,MajorObs,15FC,20 - Irregularities,Other,,1
+254810,2022-2023,MajorObs,15FC,29 - Grant,Details of Grants Received,,1
+254706,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254706,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254706,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254707,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Improper maintenance of Cash Book,Moderate Risk,1
+254707,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254707,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254708,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254708,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254708,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254761,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254761,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254761,2022-2023,ModerateRisk,14FC,09 - Violation of Rules,Others,Moderate Risk,1
+257843,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+257843,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+257843,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254721,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254721,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254721,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254787,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254787,2022-2023,ModerateRisk,14FC,09 - Violation of Rules,Others,Moderate Risk,1
+254787,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254727,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254727,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254735,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254735,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254735,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254736,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254736,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Revenue Collected but not deposited,Moderate Risk,1
+254736,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Registers not produced,Moderate Risk,1
+254753,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+254753,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254759,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254759,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254759,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254850,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254850,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+254745,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254745,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254745,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+257844,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+257844,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+257844,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254789,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254789,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254795,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254795,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254795,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254804,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Misutilisation of Discretionary Grant,Moderate Risk,1
+254804,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254804,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254806,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254806,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254806,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254809,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254809,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254809,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254810,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254810,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254812,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254812,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254812,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254837,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non maintenance of books of accounts,Moderate Risk,1
+254837,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254837,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254840,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254840,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,2
+254723,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254723,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254723,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254847,2022-2023,ModerateRisk,SFC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254847,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Moderate Risk,1
+254847,2022-2023,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254865,2022-2023,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,Moderate Risk,1
+254865,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254865,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,2
+254706,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254706,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254706,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254707,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Improper maintenance of Cash Book,,1
+254707,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254707,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254708,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254708,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254708,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254761,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254761,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254761,2022-2023,ObsInReport,14FC,09 - Violation of Rules,Others,,1
+257843,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+257843,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+257843,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254721,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254721,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254721,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254787,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254787,2022-2023,ObsInReport,14FC,09 - Violation of Rules,Others,,1
+254787,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254727,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254727,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254727,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254735,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254735,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254735,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254736,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254736,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Revenue Collected but not deposited,,1
+254736,2022-2023,ObsInReport,15FC,11- Non Production of Records,Registers not produced,,1
+254753,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254753,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254759,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254759,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254759,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254850,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254850,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254745,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254745,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254745,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+257844,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+257844,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+257844,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254789,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254789,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254795,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254795,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254795,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254804,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Misutilisation of Discretionary Grant,,1
+254804,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254804,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254806,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254806,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254806,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254809,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254809,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254809,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254810,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254810,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254810,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254812,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254812,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254812,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254837,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254837,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254837,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254840,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254840,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,2
+254723,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254723,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254723,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254847,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254847,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254847,2022-2023,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254865,2022-2023,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Non-utilization of grants,,1
+254865,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254865,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,2
+254708,2022-2023,ZeroParas,,,,,1
+254723,2022-2023,ZeroParas,,,,,1
+254727,2022-2023,ZeroParas,,,,,1
+254735,2022-2023,ZeroParas,,,,,1
+254759,2022-2023,ZeroParas,,,,,1
+254795,2022-2023,ZeroParas,,,,,1
+254804,2022-2023,ZeroParas,,,,,1
+254806,2022-2023,ZeroParas,,,,,1
+254810,2022-2023,ZeroParas,,,,,1
+254812,2022-2023,ZeroParas,,,,,1
+254837,2022-2023,ZeroParas,,,,,1
+254850,2022-2023,ZeroParas,,,,,1
+300092,2022-2023,LowRisk,Others,19- Financial status of Panchayat and physical status of schemes,Financial status of Panchayat and physical status of schemes,Low Risk,1
+276343,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254720,2022-2023,LowRisk,SFC,08 - Advances pending adjustment,Non maintenance of Advance Register,Low Risk,1
+254720,2022-2023,LowRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Low Risk,2
+254720,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254720,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254720,2022-2023,LowRisk,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254722,2022-2023,LowRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254725,2022-2023,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254725,2022-2023,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254728,2022-2023,LowRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Low Risk,1
+254728,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254728,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254734,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254734,2022-2023,LowRisk,SFC,14 - Wasteful Expenditure,Purchase of Stores or Services without requirement or in excess of requirement,Low Risk,1
+254734,2022-2023,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254821,2022-2023,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254763,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254763,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254763,2022-2023,LowRisk,GP Fund,29 - Grant,Details of Grants Received,Low Risk,1
+254762,2022-2023,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254762,2022-2023,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254767,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254768,2022-2023,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254777,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254777,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254786,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254786,2022-2023,LowRisk,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+276340,2022-2023,LowRisk,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+276340,2022-2023,LowRisk,Others,09 - Violation of Rules,Others,Low Risk,1
+276340,2022-2023,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254807,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,2
+254807,2022-2023,LowRisk,GP Fund,29 - Grant,Details of Grants Received,Low Risk,1
+254814,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254814,2022-2023,LowRisk,GP Fund,29 - Grant,Details of Grants Received,Low Risk,1
+254814,2022-2023,LowRisk,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254818,2022-2023,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254828,2022-2023,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254828,2022-2023,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254828,2022-2023,LowRisk,GP Fund,29 - Grant,Details of Grants Received,Low Risk,1
+254831,2022-2023,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254834,2022-2023,LowRisk,General,11- Non Production of Records,Others,Low Risk,1
+254834,2022-2023,LowRisk,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254838,2022-2023,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254842,2022-2023,LowRisk,15FC,14 - Wasteful Expenditure,Wasteful Expenditure on Purchase or Services,Low Risk,1
+254842,2022-2023,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254863,2022-2023,LowRisk,SFC,09 - Violation of Rules,Improper maintenance of vouchers,Low Risk,1
+254863,2022-2023,LowRisk,GP Fund,29 - Grant,Details of Grants Received,Low Risk,1
+254863,2022-2023,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+276343,2022-2023,MajorObs,General,11- Non Production of Records,Others,,1
+276343,2022-2023,MajorObs,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254768,2022-2023,MajorObs,Others,09 - Violation of Rules,Others,,1
+254831,2022-2023,MajorObs,15FC,09 - Violation of Rules,Other,,1
+254831,2022-2023,MajorObs,General,09 - Violation of Rules,Others,,1
+254831,2022-2023,MajorObs,General,11- Non Production of Records,Others,,1
+254831,2022-2023,MajorObs,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254732,2022-2023,ModerateRisk,15FC,10 - Non remittance of deductions recoveries,Labour Cess not collected /not remitted / partly remitted,Moderate Risk,1
+254732,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+257849,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,Moderate Risk,1
+254748,2022-2023,ModerateRisk,General,11- Non Production of Records,Others,Moderate Risk,1
+276344,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+276344,2022-2023,ModerateRisk,15FC,20 - Irregularities,irregularities of completed work,Moderate Risk,1
+254822,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Improper maintenance of Cash Book,Moderate Risk,1
+254822,2022-2023,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254838,2022-2023,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254841,2022-2023,ModerateRisk,15FC,10 - Non remittance of deductions recoveries,Labour Cess not collected /not remitted / partly remitted,Moderate Risk,1
+254842,2022-2023,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254849,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Monthly reconciliation not done,Moderate Risk,1
+254849,2022-2023,ModerateRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254852,2022-2023,ModerateRisk,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,Moderate Risk,1
+300092,2022-2023,ObsInReport,Others,19- Financial status of Panchayat and physical status of schemes,Financial status of Panchayat and physical status of schemes,,1
+276343,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+276343,2022-2023,ObsInReport,General,11- Non Production of Records,Others,,1
+276343,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254720,2022-2023,ObsInReport,SFC,08 - Advances pending adjustment,Non maintenance of Advance Register,,1
+254720,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,2
+254720,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254720,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254720,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254722,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254725,2022-2023,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254725,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254728,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254728,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254728,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254732,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,Labour Cess not collected /not remitted / partly remitted,,1
+254732,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254734,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254734,2022-2023,ObsInReport,SFC,14 - Wasteful Expenditure,Purchase of Stores or Services without requirement or in excess of requirement,,1
+254734,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254821,2022-2023,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+257849,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,,1
+254748,2022-2023,ObsInReport,General,11- Non Production of Records,Others,,1
+254763,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254763,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254763,2022-2023,ObsInReport,GP Fund,29 - Grant,Details of Grants Received,,1
+254762,2022-2023,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254762,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254767,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254768,2022-2023,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254768,2022-2023,ObsInReport,Others,09 - Violation of Rules,Others,,1
+276344,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+276344,2022-2023,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254777,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254777,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254786,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254786,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+276340,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+276340,2022-2023,ObsInReport,Others,09 - Violation of Rules,Others,,1
+276340,2022-2023,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254807,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254807,2022-2023,ObsInReport,GP Fund,29 - Grant,Details of Grants Received,,1
+254814,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254814,2022-2023,ObsInReport,GP Fund,29 - Grant,Details of Grants Received,,1
+254814,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254818,2022-2023,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254822,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Improper maintenance of Cash Book,,1
+254822,2022-2023,ObsInReport,15FC,20 - Irregularities,Other,,1
+254828,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254828,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254828,2022-2023,ObsInReport,GP Fund,29 - Grant,Details of Grants Received,,1
+254831,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254831,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,2
+254831,2022-2023,ObsInReport,General,11- Non Production of Records,Others,,1
+254831,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254834,2022-2023,ObsInReport,General,11- Non Production of Records,Others,,1
+254834,2022-2023,ObsInReport,GP Fund,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254838,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254838,2022-2023,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254841,2022-2023,ObsInReport,15FC,10 - Non remittance of deductions recoveries,Labour Cess not collected /not remitted / partly remitted,,1
+254842,2022-2023,ObsInReport,General,09 - Violation of Rules,Others,,1
+254842,2022-2023,ObsInReport,15FC,14 - Wasteful Expenditure,Wasteful Expenditure on Purchase or Services,,1
+254842,2022-2023,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254849,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Monthly reconciliation not done,,1
+254849,2022-2023,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254863,2022-2023,ObsInReport,SFC,09 - Violation of Rules,Improper maintenance of vouchers,,1
+254863,2022-2023,ObsInReport,GP Fund,29 - Grant,Details of Grants Received,,1
+254863,2022-2023,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254852,2022-2023,ObsInReport,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,,1
+300285,2022-2023,ZeroParas,"14FC, 15FC, General, SFC, TFC",,,,1
+300590,2022-2023,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+254829,2023-2024,HighRisk,General,11- Non Production of Records,Others,High Risk,1
+254780,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254780,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+276337,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+257847,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254738,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254738,2023-2024,LowRisk,15FC,14 - Wasteful Expenditure,Wasteful Expenditure on Purchase or Services,Low Risk,1
+254738,2023-2024,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254747,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254747,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254747,2023-2024,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+257846,2023-2024,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+257846,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+257846,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+257845,2023-2024,LowRisk,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,Low Risk,1
+257845,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254830,2023-2024,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254797,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254846,2023-2024,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254846,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254846,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254819,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254833,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254833,2023-2024,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254860,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254781,2023-2024,MajorObs,15FC,13 - Excess Payments,Non deduction of previous payments made to the contractors in final bills,,1
+254820,2023-2024,MajorObs,General,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,,1
+254829,2023-2024,MajorObs,15FC,05 - Misutilization of Grants or Funds,Fund has been transferred other than intended payee,,1
+254717,2023-2024,ModerateRisk,Others,20 - Irregularities,Other,Moderate Risk,1
+254764,2023-2024,ModerateRisk,General,08 - Advances pending adjustment,Others,Moderate Risk,1
+254764,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254801,2023-2024,ModerateRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Moderate Risk,1
+254801,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254803,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,2
+254805,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254805,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254780,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254780,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254717,2023-2024,ObsInReport,Others,20 - Irregularities,Other,,1
+276337,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+257847,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254738,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254738,2023-2024,ObsInReport,15FC,14 - Wasteful Expenditure,Wasteful Expenditure on Purchase or Services,,1
+254738,2023-2024,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254747,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254747,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254747,2023-2024,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+257846,2023-2024,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+257846,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+257846,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254764,2023-2024,ObsInReport,General,08 - Advances pending adjustment,Others,,1
+254764,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254781,2023-2024,ObsInReport,15FC,13 - Excess Payments,Non deduction of previous payments made to the contractors in final bills,,1
+257845,2023-2024,ObsInReport,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+257845,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254830,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254797,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254801,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254801,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254803,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,2
+254805,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254805,2023-2024,ObsInReport,15FC,20 - Irregularities,Other Irregularities not covered above,,1
+254846,2023-2024,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254846,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254846,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254819,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254820,2023-2024,ObsInReport,General,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,,1
+254829,2023-2024,ObsInReport,15FC,05 - Misutilization of Grants or Funds,Fund has been transferred other than intended payee,,1
+254829,2023-2024,ObsInReport,General,11- Non Production of Records,Others,,1
+254833,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254833,2023-2024,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254860,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+257833,2023-2024,ZeroParas,"14FC, 15FC, General, Others, SBM, SFC, TFC",,,,1
+254742,2023-2024,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254756,2023-2024,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254782,2023-2024,ModerateRisk,General,08 - Advances pending adjustment,Others,Moderate Risk,1
+254742,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254756,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254782,2023-2024,ObsInReport,General,08 - Advances pending adjustment,Others,,1
+254714,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254714,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254719,2023-2024,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254719,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254746,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254746,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254754,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254754,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254796,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254796,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254798,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254798,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+300088,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+300093,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254857,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254857,2023-2024,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254714,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254714,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254719,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254719,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254746,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254746,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254754,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254754,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254796,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254796,2023-2024,ObsInReport,15FC,20 - Irregularities,Other Irregularities not covered above,,1
+254798,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254798,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+300088,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+300093,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254857,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254857,2023-2024,ObsInReport,SFC,20 - Irregularities,Other,,1
+254718,2023-2024,LowRisk,15FC,09 - Violation of Rules,Other,Low Risk,1
+254730,2023-2024,LowRisk,15FC,11- Non Production of Records,Not providing files,Low Risk,1
+254825,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+300094,2023-2024,LowRisk,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,Low Risk,1
+254868,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254718,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254730,2023-2024,ObsInReport,15FC,11- Non Production of Records,Not providing files,,1
+254825,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+300094,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Purchases of Item without proper procedure,,1
+254868,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+300094,2023-2024,ZeroParas,MPLAD,,,,1
+254706,2023-2024,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254707,2023-2024,LowRisk,SFC,18 - Others,Not achieving the targets,Low Risk,1
+254708,2023-2024,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254710,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254710,2023-2024,LowRisk,Others,09 - Violation of Rules,Other,Low Risk,1
+254710,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254761,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254761,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254761,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254787,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254727,2023-2024,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254735,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254736,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254736,2023-2024,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254753,2023-2024,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254753,2023-2024,LowRisk,Others,09 - Violation of Rules,Other,Low Risk,1
+254753,2023-2024,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254759,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254759,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254850,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254745,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254745,2023-2024,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+257844,2023-2024,LowRisk,15FC,09 - Violation of Rules,Payment against the rule,Low Risk,1
+254789,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254795,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254804,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254806,2023-2024,LowRisk,SFC,18 - Others,ANY OTHER OBSERVATIONS NOT COVERED UNDER ANY OF SUB CATEGORIES.,Low Risk,1
+254809,2023-2024,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254809,2023-2024,LowRisk,Others,19- Financial status of Panchayat and physical status of schemes,Financial status of Panchayat and physical status of schemes,Low Risk,1
+254809,2023-2024,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254810,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254812,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254840,2023-2024,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254847,2023-2024,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254706,2023-2024,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254707,2023-2024,ObsInReport,SFC,18 - Others,Not achieving the targets,,1
+254708,2023-2024,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254710,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254710,2023-2024,ObsInReport,Others,09 - Violation of Rules,Other,,1
+254710,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254761,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254761,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254761,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254787,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254727,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254735,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254736,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254736,2023-2024,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254753,2023-2024,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254753,2023-2024,ObsInReport,Others,09 - Violation of Rules,Other,,1
+254753,2023-2024,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254759,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254759,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254850,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254745,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254745,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+257844,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Payment against the rule,,1
+254789,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254795,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254804,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254806,2023-2024,ObsInReport,SFC,18 - Others,ANY OTHER OBSERVATIONS NOT COVERED UNDER ANY OF SUB CATEGORIES.,,1
+254809,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254809,2023-2024,ObsInReport,Others,19- Financial status of Panchayat and physical status of schemes,Financial status of Panchayat and physical status of schemes,,1
+254809,2023-2024,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254810,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254812,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254840,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254847,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254722,2023-2024,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254725,2023-2024,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+276341,2023-2024,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+300590,2023-2024,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254725,2023-2024,MajorObs,15FC,09 - Violation of Rules,Non-deduction of GST,,1
+254728,2023-2024,MajorObs,15FC,11- Non Production of Records,Registers not produced,,1
+254763,2023-2024,MajorObs,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254762,2023-2024,MajorObs,15FC,20 - Irregularities,Other,,1
+254777,2023-2024,MajorObs,15FC,20 - Irregularities,Non Production of Technical and administrative sanction and compliciton certificate,,1
+254807,2023-2024,MajorObs,15FC,09 - Violation of Rules,Other,,1
+254828,2023-2024,MajorObs,15FC,20 - Irregularities,Taxes or cess as per act not Implemented,,1
+254863,2023-2024,MajorObs,15FC,20 - Irregularities,Other,,1
+276343,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+276343,2023-2024,ModerateRisk,15FC,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,Moderate Risk,1
+254734,2023-2024,ModerateRisk,15FC,20 - Irregularities,Taxes or cess as per act not Implemented,Moderate Risk,1
+254734,2023-2024,ModerateRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Moderate Risk,1
+257849,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+257849,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+257849,2023-2024,ModerateRisk,15FC,20 - Irregularities,irregularities of completed work,Moderate Risk,1
+254763,2023-2024,ModerateRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Moderate Risk,1
+300285,2023-2024,ModerateRisk,SFC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254762,2023-2024,ModerateRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Moderate Risk,1
+254768,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,2
+254768,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+276344,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+276344,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+276341,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254828,2023-2024,ModerateRisk,General,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,Moderate Risk,1
+254831,2023-2024,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+254831,2023-2024,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254831,2023-2024,ModerateRisk,SFC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254831,2023-2024,ModerateRisk,15FC,20 - Irregularities,irregularities of completed work,Moderate Risk,1
+254831,2023-2024,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254834,2023-2024,ModerateRisk,15FC,20 - Irregularities,irregularities of completed work,Moderate Risk,1
+254834,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254849,2023-2024,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254849,2023-2024,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254852,2023-2024,ModerateRisk,15FC,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,Moderate Risk,1
+254852,2023-2024,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254852,2023-2024,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+276343,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+276343,2023-2024,ObsInReport,15FC,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,,1
+254722,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254725,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non-deduction of GST,,1
+254725,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254728,2023-2024,ObsInReport,15FC,11- Non Production of Records,Registers not produced,,1
+254734,2023-2024,ObsInReport,15FC,20 - Irregularities,Taxes or cess as per act not Implemented,,1
+254734,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+257849,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+257849,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+257849,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254763,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254763,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+300285,2023-2024,ObsInReport,SFC,20 - Irregularities,Other Irregularities not covered above,,1
+254762,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254762,2023-2024,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254768,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,2
+254768,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+276344,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+276344,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254777,2023-2024,ObsInReport,15FC,20 - Irregularities,Non Production of Technical and administrative sanction and compliciton certificate,,1
+254807,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+276341,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+276341,2023-2024,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+300590,2023-2024,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254828,2023-2024,ObsInReport,General,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,,1
+254828,2023-2024,ObsInReport,15FC,20 - Irregularities,Taxes or cess as per act not Implemented,,1
+254831,2023-2024,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254831,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254831,2023-2024,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254831,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254831,2023-2024,ObsInReport,SFC,20 - Irregularities,Other,,1
+254834,2023-2024,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254834,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254849,2023-2024,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254849,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254863,2023-2024,ObsInReport,15FC,20 - Irregularities,Other,,1
+254852,2023-2024,ObsInReport,15FC,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,,1
+254852,2023-2024,ObsInReport,General,09 - Violation of Rules,Others,,1
+254852,2023-2024,ObsInReport,SFC,20 - Irregularities,Other,,1
+254738,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254747,2024-2025,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254830,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254801,2024-2025,LowRisk,Others,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,Low Risk,1
+254846,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254829,2024-2025,LowRisk,SFC,08 - Advances pending adjustment,Others,Low Risk,1
+254717,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+257833,2024-2025,ModerateRisk,15FC,13 - Excess Payments,Other,Moderate Risk,1
+254773,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254773,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254781,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254781,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254830,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254797,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254797,2024-2025,ModerateRisk,Others,20 - Irregularities,Other,Moderate Risk,1
+254819,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254820,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254820,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254860,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254717,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254738,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254747,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+257833,2024-2025,ObsInReport,15FC,13 - Excess Payments,Other,,1
+254773,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254773,2024-2025,ObsInReport,15FC,20 - Irregularities,Other Irregularities not covered above,,1
+254781,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254781,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254830,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,2
+254797,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254797,2024-2025,ObsInReport,Others,20 - Irregularities,Other,,1
+254801,2024-2025,ObsInReport,Others,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,,1
+254846,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254819,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254820,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254820,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254829,2024-2025,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254860,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254713,2024-2025,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254713,2024-2025,LowRisk,15FC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254741,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,2
+254760,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,2
+254765,2024-2025,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254853,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254782,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254790,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254800,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254808,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254816,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254855,2024-2025,LowRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Low Risk,1
+254742,2024-2025,ModerateRisk,15FC,20 - Irregularities,Work/Purchase rule not followed,Moderate Risk,1
+276335,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+276335,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254756,2024-2025,ModerateRisk,15FC,11- Non Production of Records,Others,Moderate Risk,1
+254756,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254776,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254784,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254793,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,GST deducted but not deposited,Moderate Risk,1
+254793,2024-2025,ModerateRisk,Others,09 - Violation of Rules,GST deducted but not deposited,Moderate Risk,1
+254813,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254813,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254713,2024-2025,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254713,2024-2025,ObsInReport,15FC,20 - Irregularities,Work/Purchase rule not followed,,1
+254741,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,2
+254742,2024-2025,ObsInReport,15FC,20 - Irregularities,Work/Purchase rule not followed,,1
+276335,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+276335,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254756,2024-2025,ObsInReport,15FC,11- Non Production of Records,Others,,1
+254756,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254760,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,2
+254765,2024-2025,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254853,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,2
+254776,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254782,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254784,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254790,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254793,2024-2025,ObsInReport,15FC,09 - Violation of Rules,GST deducted but not deposited,,1
+254793,2024-2025,ObsInReport,Others,09 - Violation of Rules,GST deducted but not deposited,,1
+254800,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,2
+254808,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254813,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254813,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254816,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254855,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254757,2024-2025,HighRisk,SFC,11- Non Production of Records,Files not produced,High Risk,1
+254836,2024-2025,HighRisk,15FC,11- Non Production of Records,Files not produced,High Risk,1
+254752,2024-2025,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254757,2024-2025,LowRisk,SFC,20 - Irregularities,Other,Low Risk,1
+254766,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254775,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+300187,2024-2025,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254788,2024-2025,LowRisk,SFC,20 - Irregularities,Other,Low Risk,1
+254802,2024-2025,LowRisk,SFC,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,Low Risk,1
+300189,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254823,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254815,2024-2025,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254839,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254861,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254861,2024-2025,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254866,2024-2025,LowRisk,15FC,11- Non Production of Records,Registers not produced,Low Risk,1
+254711,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,Moderate Risk,1
+254711,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Other,Moderate Risk,1
+254714,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254715,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Other,Moderate Risk,1
+254716,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254716,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+276342,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+276342,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254719,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254729,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+254729,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+300194,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+300194,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+300196,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+300196,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+257853,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254779,2024-2025,ModerateRisk,General,11- Non Production of Records,Others,Moderate Risk,1
+254778,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254778,2024-2025,ModerateRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Moderate Risk,1
+254769,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254769,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254772,2024-2025,ModerateRisk,Others,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+257852,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+257852,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254783,2024-2025,ModerateRisk,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,Moderate Risk,1
+254783,2024-2025,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+254783,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254792,2024-2025,ModerateRisk,General,11- Non Production of Records,Others,Moderate Risk,1
+254794,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254794,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Payment made against incomplete voucher,Moderate Risk,1
+254799,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254799,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254811,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254811,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254811,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Not providing files,Moderate Risk,1
+254817,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254817,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254835,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254835,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other Irregularities not covered above,Moderate Risk,1
+254844,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254844,2024-2025,ModerateRisk,General,11- Non Production of Records,Others,Moderate Risk,1
+254848,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,1
+254848,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254854,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254854,2024-2025,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254856,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,Moderate Risk,1
+254856,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Other,Moderate Risk,1
+254711,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Noncompliance of rules on execution of works/supply of goods,,1
+254711,2024-2025,ObsInReport,SFC,11- Non Production of Records,Other,,1
+254714,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254715,2024-2025,ObsInReport,SFC,11- Non Production of Records,Other,,1
+254716,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254716,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+276342,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+276342,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254719,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254729,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254729,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+300194,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+300194,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+300196,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+300196,2024-2025,ObsInReport,SFC,20 - Irregularities,Other Irregularities not covered above,,1
+257853,2024-2025,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254779,2024-2025,ObsInReport,General,11- Non Production of Records,Others,,1
+254778,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254778,2024-2025,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254752,2024-2025,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254757,2024-2025,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254757,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254766,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254769,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254769,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254772,2024-2025,ObsInReport,Others,20 - Irregularities,Other Irregularities not covered above,,1
+254775,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+257852,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+257852,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+300187,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254783,2024-2025,ObsInReport,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254783,2024-2025,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254783,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254788,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254792,2024-2025,ObsInReport,General,11- Non Production of Records,Others,,1
+254794,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254794,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Payment made against incomplete voucher,,1
+254799,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254799,2024-2025,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254802,2024-2025,ObsInReport,SFC,20 - Irregularities,All Irregularities related to the scheme and Purchase of Raw Materials,,1
+254811,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254811,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254811,2024-2025,ObsInReport,SFC,11- Non Production of Records,Not providing files,,1
+300189,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254817,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254817,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254823,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254835,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254835,2024-2025,ObsInReport,SFC,20 - Irregularities,Other Irregularities not covered above,,1
+254836,2024-2025,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254815,2024-2025,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254839,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254844,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254844,2024-2025,ObsInReport,General,11- Non Production of Records,Others,,1
+254848,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254848,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254854,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254854,2024-2025,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254856,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Expenditure not made due to non execution of work,,1
+254856,2024-2025,ObsInReport,SFC,11- Non Production of Records,Other,,1
+254861,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254861,2024-2025,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254866,2024-2025,ObsInReport,15FC,11- Non Production of Records,Registers not produced,,1
+300100,2024-2025,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254718,2024-2025,LowRisk,15FC,09 - Violation of Rules,Other,Low Risk,1
+254718,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254712,2024-2025,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254724,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254731,2024-2025,LowRisk,Others,03 - Diversion of Grant or Fund,Diversion of Fund,Low Risk,1
+254731,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254733,2024-2025,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+254851,2024-2025,LowRisk,Others,09 - Violation of Rules,Other,Low Risk,1
+254791,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254743,2024-2025,ModerateRisk,15FC,20 - Irregularities,Other,Moderate Risk,1
+254825,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Other,Moderate Risk,1
+300100,2024-2025,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254718,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254718,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254712,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254724,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254731,2024-2025,ObsInReport,Others,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254731,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254733,2024-2025,ObsInReport,Others,20 - Irregularities,Other,,1
+254743,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254851,2024-2025,ObsInReport,Others,09 - Violation of Rules,Other,,1
+254791,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254825,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Other,,1
+254707,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254708,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254727,2024-2025,LowRisk,General,08 - Advances pending adjustment,Others,Low Risk,1
+254727,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254735,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254736,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254753,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254850,2024-2025,LowRisk,General,08 - Advances pending adjustment,Others,Low Risk,1
+254809,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254809,2024-2025,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254812,2024-2025,LowRisk,SFC,08 - Advances pending adjustment,Others,Low Risk,1
+254840,2024-2025,LowRisk,General,08 - Advances pending adjustment,Others,Low Risk,1
+254840,2024-2025,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+257843,2024-2025,MajorObs,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254707,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254708,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254721,2024-2025,ModerateRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Moderate Risk,1
+254745,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+257844,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254707,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,2
+254708,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,2
+257843,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254721,2024-2025,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254727,2024-2025,ObsInReport,General,08 - Advances pending adjustment,Others,,1
+254727,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254735,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254736,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254753,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254850,2024-2025,ObsInReport,General,08 - Advances pending adjustment,Others,,1
+254745,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+257844,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254809,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254809,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254812,2024-2025,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254840,2024-2025,ObsInReport,General,08 - Advances pending adjustment,Others,,1
+254840,2024-2025,ObsInReport,15FC,20 - Irregularities,Other,,1
+254720,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254734,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+257849,2024-2025,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254763,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+300285,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+300285,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254762,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254768,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+276344,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+276344,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254786,2024-2025,LowRisk,15FC,20 - Irregularities,E-tendering process is not adopted,Low Risk,1
+254807,2024-2025,LowRisk,15FC,09 - Violation of Rules,Others,Low Risk,1
+300590,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+300590,2024-2025,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254834,2024-2025,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254849,2024-2025,LowRisk,General,09 - Violation of Rules,Non preparation or late preparation of Budget,Low Risk,1
+254849,2024-2025,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254863,2024-2025,LowRisk,15FC,29 - Grant,Details of Grants Received,Low Risk,1
+254852,2024-2025,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254722,2024-2025,ModerateRisk,SFC,08 - Advances pending adjustment,Others,Moderate Risk,1
+254722,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Moderate Risk,2
+254725,2024-2025,ModerateRisk,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,Moderate Risk,1
+254725,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254728,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254728,2024-2025,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+254748,2024-2025,ModerateRisk,SFC,09 - Violation of Rules,Others,Moderate Risk,1
+254748,2024-2025,ModerateRisk,SFC,11- Non Production of Records,Files not produced,Moderate Risk,1
+254777,2024-2025,ModerateRisk,15FC,11- Non Production of Records,Files not produced,Moderate Risk,1
+276340,2024-2025,ModerateRisk,15FC,11- Non Production of Records,Other,Moderate Risk,1
+276340,2024-2025,ModerateRisk,General,11- Non Production of Records,Others,Moderate Risk,1
+254838,2024-2025,ModerateRisk,15FC,09 - Violation of Rules,Procedural Lapses,Moderate Risk,1
+254838,2024-2025,ModerateRisk,Others,20 - Irregularities,Other,Moderate Risk,1
+254842,2024-2025,ModerateRisk,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,Moderate Risk,1
+254842,2024-2025,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254720,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254722,2024-2025,ObsInReport,SFC,08 - Advances pending adjustment,Others,,1
+254722,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,2
+254725,2024-2025,ObsInReport,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254725,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254728,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254728,2024-2025,ObsInReport,SFC,20 - Irregularities,Other,,1
+254734,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+257849,2024-2025,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254748,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254748,2024-2025,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254763,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+300285,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+300285,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254762,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254768,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+276344,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+276344,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254777,2024-2025,ObsInReport,15FC,11- Non Production of Records,Files not produced,,1
+254786,2024-2025,ObsInReport,15FC,20 - Irregularities,E-tendering process is not adopted,,1
+276340,2024-2025,ObsInReport,15FC,11- Non Production of Records,Other,,1
+276340,2024-2025,ObsInReport,General,11- Non Production of Records,Others,,1
+254807,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Others,,1
+300590,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+300590,2024-2025,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254834,2024-2025,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254838,2024-2025,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254838,2024-2025,ObsInReport,Others,20 - Irregularities,Other,,1
+254842,2024-2025,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Unspent Grants,,1
+254842,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254849,2024-2025,ObsInReport,General,09 - Violation of Rules,Non preparation or late preparation of Budget,,1
+254849,2024-2025,ObsInReport,General,09 - Violation of Rules,Others,,1
+254863,2024-2025,ObsInReport,15FC,29 - Grant,Details of Grants Received,,1
+254852,2024-2025,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+257846,2025-2026,LowRisk,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+254781,2025-2026,LowRisk,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,Low Risk,1
+257845,2025-2026,LowRisk,Others,20 - Irregularities,Other Irregularities not covered above,Low Risk,1
+257845,2025-2026,LowRisk,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+254801,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+254803,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+254803,2025-2026,LowRisk,Others,20 - Irregularities,Procurement of different items without observing codal formalities,Low Risk,1
+254805,2025-2026,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254781,2025-2026,ModerateRisk,Others,20 - Irregularities,Other,Moderate Risk,1
+254801,2025-2026,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+257846,2025-2026,ObsInReport,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+254781,2025-2026,ObsInReport,SFC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254781,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+257845,2025-2026,ObsInReport,Others,20 - Irregularities,Other Irregularities not covered above,,1
+257845,2025-2026,ObsInReport,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+254801,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254801,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+254803,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+254803,2025-2026,ObsInReport,Others,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254805,2025-2026,ObsInReport,15FC,20 - Irregularities,Other,,1
+254797,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254819,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254830,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254860,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254742,2025-2026,LowRisk,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+276335,2025-2026,LowRisk,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+254782,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254782,2025-2026,LowRisk,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+254784,2025-2026,LowRisk,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+254800,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254813,2025-2026,LowRisk,14FC,20 - Irregularities,Procurement of different items without observing codal formalities,Low Risk,1
+254858,2025-2026,LowRisk,Others,20 - Irregularities,Procurement of different items without observing codal formalities,Low Risk,1
+254784,2025-2026,ModerateRisk,Others,20 - Irregularities,Other,Moderate Risk,1
+254742,2025-2026,ObsInReport,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+276335,2025-2026,ObsInReport,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+254782,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254782,2025-2026,ObsInReport,Others,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+254784,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+254784,2025-2026,ObsInReport,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+254800,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254813,2025-2026,ObsInReport,14FC,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254858,2025-2026,ObsInReport,Others,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254713,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254741,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254742,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254750,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254751,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254756,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254760,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254765,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254790,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254816,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254827,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254853,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254855,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254859,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+276335,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254798,2025-2026,HighRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,High Risk,1
+257853,2025-2026,LowRisk,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,Low Risk,1
+254779,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254754,2025-2026,LowRisk,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,Low Risk,1
+254766,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254775,2025-2026,LowRisk,15FC,04 - Non Utilization of Grants before lapsable date,Scheme grant not utilised within time,Low Risk,1
+254775,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254775,2025-2026,LowRisk,15FC,09 - Violation of Rules,Others,Low Risk,1
+254775,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254792,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+300189,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+300189,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254815,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254839,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254861,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254796,2025-2026,ModerateRisk,SFC,20 - Irregularities,Other,Moderate Risk,1
+257853,2025-2026,ObsInReport,15FC,03 - Diversion of Grant or Fund,Diversion of Fund,,1
+254779,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254754,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Non compliance of Rules on execution of work,,1
+254766,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254775,2025-2026,ObsInReport,15FC,04 - Non Utilization of Grants before lapsable date,Scheme grant not utilised within time,,1
+254775,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254775,2025-2026,ObsInReport,15FC,09 - Violation of Rules,Others,,1
+254775,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254792,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254796,2025-2026,ObsInReport,SFC,20 - Irregularities,Other,,1
+254798,2025-2026,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+300189,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+300189,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254815,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254839,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254861,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254711,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254715,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254716,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254729,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254752,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254757,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254758,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254769,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254772,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254778,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254783,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254785,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254788,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254794,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254802,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254811,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254817,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254823,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254835,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254836,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254844,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254848,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254854,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254856,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254862,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254864,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254866,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254866,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+257852,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+276342,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300194,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300196,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254709,2025-2026,LowRisk,Others,09 - Violation of Rules,Other,Low Risk,1
+254709,2025-2026,LowRisk,Others,09 - Violation of Rules,Payment made without voucher,Low Risk,1
+254709,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254709,2025-2026,LowRisk,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",Low Risk,1
+300095,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+300095,2025-2026,LowRisk,Others,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254712,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+254731,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254733,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254733,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254740,2025-2026,LowRisk,Others,09 - Violation of Rules,Procedural Lapses,Low Risk,1
+254744,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254749,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254749,2025-2026,LowRisk,SFC,11- Non Production of Records,Other,Low Risk,1
+254749,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254770,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254824,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,2
+254825,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254845,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254845,2025-2026,LowRisk,SFC,11- Non Production of Records,Other,Low Risk,1
+254845,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254824,2025-2026,MajorObs,Others,11- Non Production of Records,Others,,1
+254709,2025-2026,ObsInReport,Others,09 - Violation of Rules,Other,,1
+254709,2025-2026,ObsInReport,Others,09 - Violation of Rules,Payment made without voucher,,1
+254709,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254709,2025-2026,ObsInReport,SFC,20 - Irregularities,"Procedural lapses in implementing the scheme(Resolution, meetings etc)",,1
+300095,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+300095,2025-2026,ObsInReport,Others,20 - Irregularities,Work/Purchase rule not followed,,1
+254712,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+254731,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254733,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254733,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254740,2025-2026,ObsInReport,Others,09 - Violation of Rules,Procedural Lapses,,1
+254744,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254749,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254749,2025-2026,ObsInReport,SFC,11- Non Production of Records,Other,,1
+254749,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254770,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254824,2025-2026,ObsInReport,Others,11- Non Production of Records,Others,,1
+254824,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,2
+254825,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254845,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254845,2025-2026,ObsInReport,SFC,11- Non Production of Records,Other,,1
+254845,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254718,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254724,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254730,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254737,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254739,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254743,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254755,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254774,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254791,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254832,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254851,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254867,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254868,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254869,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+257848,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+276336,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+276338,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300082,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300089,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300094,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300100,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254787,2025-2026,HighRisk,General,09 - Violation of Rules,Others,High Risk,1
+254706,2025-2026,LowRisk,Others,20 - Irregularities,Procurement of different items without observing codal formalities,Low Risk,1
+254840,2025-2026,LowRisk,15FC,20 - Irregularities,Other,Low Risk,1
+254840,2025-2026,LowRisk,Others,20 - Irregularities,Other,Low Risk,1
+254707,2025-2026,MajorObs,SFC,11- Non Production of Records,Others,,1
+254761,2025-2026,MajorObs,SFC,20 - Irregularities,Other,,1
+254707,2025-2026,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254761,2025-2026,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254787,2025-2026,ModerateRisk,General,09 - Violation of Rules,Others,Moderate Risk,1
+254787,2025-2026,ModerateRisk,Others,20 - Irregularities,Procurement of different items without observing codal formalities,Moderate Risk,1
+254706,2025-2026,ObsInReport,Others,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254707,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254707,2025-2026,ObsInReport,SFC,11- Non Production of Records,Others,,1
+254761,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254761,2025-2026,ObsInReport,SFC,20 - Irregularities,Other,,1
+254787,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254787,2025-2026,ObsInReport,Others,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254840,2025-2026,ObsInReport,15FC,20 - Irregularities,Other,,1
+254840,2025-2026,ObsInReport,Others,20 - Irregularities,Other,,1
+254708,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254723,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254727,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254735,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254736,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254753,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254753,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254759,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254789,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254795,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254804,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254806,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254809,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254809,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254810,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254812,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254837,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254847,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254850,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254850,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+257844,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+276343,2025-2026,LowRisk,15FC,09 - Violation of Rules,Others,Low Risk,1
+276343,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,2
+254720,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254720,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254720,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254722,2025-2026,LowRisk,Others,20 - Irregularities,irregularities of completed work,Low Risk,1
+254722,2025-2026,LowRisk,15FC,20 - Irregularities,Non recovery/less recovery,Low Risk,1
+254725,2025-2026,LowRisk,SFC,03 - Diversion of Grant or Fund,Diversion of fund from this account without consent of the competent authority,Low Risk,1
+254725,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254725,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254728,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254728,2025-2026,LowRisk,SFC,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254728,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254728,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254734,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,3
+254734,2025-2026,LowRisk,General,11- Non Production of Records,Others,Low Risk,1
+254821,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254821,2025-2026,LowRisk,Others,09 - Violation of Rules,Other,Low Risk,1
+254821,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+257849,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+257849,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+257849,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254748,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254748,2025-2026,LowRisk,15FC,09 - Violation of Rules,Violation of scheme guidelines,Low Risk,1
+254748,2025-2026,LowRisk,SFC,11- Non Production of Records,Files not produced,Low Risk,1
+254748,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254763,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254763,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,3
+300285,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,2
+254762,2025-2026,LowRisk,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,Low Risk,1
+254762,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254762,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254767,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254767,2025-2026,LowRisk,General,11- Non Production of Records,Others,Low Risk,1
+254767,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254768,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254768,2025-2026,LowRisk,SFC,11- Non Production of Records,Files not produced,Low Risk,1
+254768,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+276344,2025-2026,LowRisk,SFC,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+276344,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+276344,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254777,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254777,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254777,2025-2026,LowRisk,Others,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254786,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254786,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+276340,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+276340,2025-2026,LowRisk,SFC,11- Non Production of Records,Other,Low Risk,1
+276340,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254807,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254807,2025-2026,LowRisk,General,11- Non Production of Records,Others,Low Risk,1
+254807,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254807,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254814,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254814,2025-2026,LowRisk,Others,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254814,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254814,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+276341,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+276341,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,2
+276341,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+300590,2025-2026,LowRisk,15FC,03 - Diversion of Grant or Fund,Diversion from other funds to CFC funds ( Not recouped during the same financial year),Low Risk,1
+300590,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+300590,2025-2026,LowRisk,General,11- Non Production of Records,Others,Low Risk,1
+300590,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+300590,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254828,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254828,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254828,2025-2026,LowRisk,SFC,20 - Irregularities,Work/Purchase rule not followed,Low Risk,1
+254831,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254831,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,2
+254834,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254834,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254834,2025-2026,LowRisk,SFC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254838,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254838,2025-2026,LowRisk,15FC,09 - Violation of Rules,Procedural Lapses,Low Risk,1
+254838,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254842,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254842,2025-2026,LowRisk,SFC,09 - Violation of Rules,Others,Low Risk,1
+254849,2025-2026,LowRisk,SFC,10 - Non remittance of deductions recoveries,Statutory Deductions/recoveries not remitted or partly remitted,Low Risk,1
+254849,2025-2026,LowRisk,SFC,11- Non Production of Records,Files not produced,Low Risk,1
+254849,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254849,2025-2026,LowRisk,SFC,20 - Irregularities,Procurement of different items without observing codal formalities,Low Risk,1
+254863,2025-2026,LowRisk,General,09 - Violation of Rules,Others,Low Risk,1
+254863,2025-2026,LowRisk,15FC,11- Non Production of Records,Non production of files/ vouchers,Low Risk,1
+254863,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254863,2025-2026,LowRisk,15FC,29 - Grant,Grants utilization and pending detail of various schemes,Low Risk,1
+254852,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,1
+254852,2025-2026,LowRisk,15FC,20 - Irregularities,irregularities of completed work,Low Risk,1
+254870,2025-2026,LowRisk,General,09 - Violation of Rules,Non maintenance of books of accounts,Low Risk,2
+276343,2025-2026,ObsInReport,15FC,09 - Violation of Rules,Others,,1
+276343,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,2
+254720,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254720,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254720,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254722,2025-2026,ObsInReport,Others,20 - Irregularities,irregularities of completed work,,1
+254722,2025-2026,ObsInReport,15FC,20 - Irregularities,Non recovery/less recovery,,1
+254725,2025-2026,ObsInReport,SFC,03 - Diversion of Grant or Fund,Diversion of fund from this account without consent of the competent authority,,1
+254725,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254725,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254728,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254728,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254728,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254728,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254734,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,3
+254734,2025-2026,ObsInReport,General,11- Non Production of Records,Others,,1
+254821,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254821,2025-2026,ObsInReport,Others,09 - Violation of Rules,Other,,1
+254821,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+257849,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+257849,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+257849,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254748,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254748,2025-2026,ObsInReport,15FC,09 - Violation of Rules,Violation of scheme guidelines,,1
+254748,2025-2026,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254748,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254763,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254763,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,3
+300285,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,2
+254762,2025-2026,ObsInReport,15FC,09 - Violation of Rules,Purchases Non Observance of Rules,,1
+254762,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254762,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254767,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254767,2025-2026,ObsInReport,General,11- Non Production of Records,Others,,1
+254767,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254768,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254768,2025-2026,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254768,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+276344,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Non maintenance of books of accounts,,1
+276344,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+276344,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254777,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254777,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254777,2025-2026,ObsInReport,Others,20 - Irregularities,Work/Purchase rule not followed,,1
+254786,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254786,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+276340,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+276340,2025-2026,ObsInReport,SFC,11- Non Production of Records,Other,,1
+276340,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254807,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254807,2025-2026,ObsInReport,General,11- Non Production of Records,Others,,1
+254807,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254807,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254814,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254814,2025-2026,ObsInReport,Others,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254814,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254814,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+276341,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+276341,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,2
+276341,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+300590,2025-2026,ObsInReport,15FC,03 - Diversion of Grant or Fund,Diversion from other funds to CFC funds ( Not recouped during the same financial year),,1
+300590,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+300590,2025-2026,ObsInReport,General,11- Non Production of Records,Others,,1
+300590,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+300590,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254828,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254828,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254828,2025-2026,ObsInReport,SFC,20 - Irregularities,Work/Purchase rule not followed,,1
+254831,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254831,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,2
+254834,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254834,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254834,2025-2026,ObsInReport,SFC,20 - Irregularities,irregularities of completed work,,1
+254838,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254838,2025-2026,ObsInReport,15FC,09 - Violation of Rules,Procedural Lapses,,1
+254838,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254842,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254842,2025-2026,ObsInReport,SFC,09 - Violation of Rules,Others,,1
+254849,2025-2026,ObsInReport,SFC,10 - Non remittance of deductions recoveries,Statutory Deductions/recoveries not remitted or partly remitted,,1
+254849,2025-2026,ObsInReport,SFC,11- Non Production of Records,Files not produced,,1
+254849,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254849,2025-2026,ObsInReport,SFC,20 - Irregularities,Procurement of different items without observing codal formalities,,1
+254863,2025-2026,ObsInReport,General,09 - Violation of Rules,Others,,1
+254863,2025-2026,ObsInReport,15FC,11- Non Production of Records,Non production of files/ vouchers,,1
+254863,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254863,2025-2026,ObsInReport,15FC,29 - Grant,Grants utilization and pending detail of various schemes,,1
+254852,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,1
+254852,2025-2026,ObsInReport,15FC,20 - Irregularities,irregularities of completed work,,1
+254870,2025-2026,ObsInReport,General,09 - Violation of Rules,Non maintenance of books of accounts,,2
+254732,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254818,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254822,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+254841,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1
+300092,2025-2026,ZeroParas,"14FC, 15FC, General, MPLAD, Others, SBM, SFC, TFC",,,,1

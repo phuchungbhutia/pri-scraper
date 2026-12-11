@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sikkim PRI Audit Analytics — eGramSwaraj</title>
+<meta name="description" content="Interactive analytics dashboard for Sikkim Gram Panchayat and Zilla Panchayat finances from eGramSwaraj: receipts, expenditure, GPDP plan vs actual reconciliation.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="site-nav no-print" aria-label="Page sections">
+    <a href="#finance">Finance</a>
+    <a href="#reconciliation">Plan vs Expenditure</a>
+    <a href="#audit">Audit Status</a>
+    <a href="#activity-recon">Activity Audit</a>
+    <a href="#ledger">Unit Ledger</a>
+    <a href="#vouchers">Vouchers</a>
+    <a href="#activities">GPDP Activities</a>
+    <a href="#profiles">GP Profiles</a>
+    <a href="#links">Unit Links</a>
+  </nav>
+
+  <header class="site-header">
+    <h1 class="site-title">Sikkim PRI <span class="accent">Audit Analytics</span></h1>
+    <p class="site-sub">Receipts, expenditure and GPDP plan reconciliation for Sikkim&rsquo;s Gram Panchayats &amp; Zilla Panchayats — sourced live from the eGramSwaraj portal.</p>
+    <p class="meta-line" id="metaLine">Loading data&hellip;</p>
+  </header>
+
+  <div class="toolbar no-print" role="search">
+    <div><label for="districtFilter">District</label><br>
+      <select id="districtFilter"><option value="ALL">All districts</option></select></div>
+    <div><label for="fyFilter">Financial year</label><br>
+      <select id="fyFilter"><option value="ALL">All years</option></select></div>
+    <div><label for="unitFilter">Unit (GP/ZP)</label><br>
+      <select id="unitFilter"><option value="ALL">All units</option></select></div>
+    <div><label for="searchBox">Search</label><br>
+      <input type="search" id="searchBox" placeholder="GP name, code, district&hellip;"></div>
+    <div style="margin-left:auto; display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="btn ghost" id="refreshBtn" type="button" title="Ask the serverless refresh proxy to re-fetch the latest eGramSwaraj data and rebuild this dashboard (no token needed)">⟳ Refresh data</button>
+      <button class="btn ghost" id="exportCsvBtn" type="button">Export CSV</button>
+      <button class="btn ghost" id="exportXlsxBtn" type="button">Export Excel</button>
+      <button class="btn" id="printBtn" type="button">Print Report</button>
+    </div>
+  </div>
+
+  <p id="refreshStatus" class="refresh-status" aria-live="polite"></p>
+
+  <section id="finance">
+    <div class="cards">
+      <div class="card"><h3>Total Receipts</h3><div class="val" id="kpiReceipts">—</div><div class="sub" id="kpiReceiptsSub"></div></div>
+      <div class="card"><h3>Total Payments</h3><div class="val" id="kpiPayments">—</div><div class="sub" id="kpiPaymentsSub"></div></div>
+      <div class="card"><h3>Closing Balance</h3><div class="val" id="kpiClosing">—</div><div class="sub" id="kpiClosingSub"></div></div>
+      <div class="card"><h3>Units Covered</h3><div class="val" id="kpiUnits">—</div><div class="sub" id="kpiUnitsSub"></div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel"><h3>Receipts vs Payments by District (₹ crore)</h3>
+        <div class="chart-box"><canvas id="districtChart"></canvas></div></div>
+      <div class="panel"><h3>Payments by Component</h3>
+        <div class="chart-box"><canvas id="componentChart"></canvas></div></div>
+    </div>
+    <div class="panel"><h3>Year-wise Receipts &amp; Payments (₹ crore)</h3>
+      <div class="chart-box" style="height:240px"><canvas id="yearChart"></canvas></div></div>
+
+    <div class="panel" id="payeesPanel">
+      <h3>Top 10 Payees by Amount Paid</h3>
+      <div id="payeesBody"><div class="empty-state">Awaiting voucher-level data — payee rankings appear after a logged-in browser voucher scrape is ingested (<code>run_audit.py</code>). Finance aggregates above come from the public Receipt &amp; Expenditure API, which does not publish payees.</div></div>
+    </div>
+  </section>
+
+  <section id="reconciliation">
+    <h2 class="section-title">Plan vs Expenditure Reconciliation</h2>
+    <p class="section-note">GPDP approved-plan outlay (plan tables) matched against actual payments from the Receipt &amp; Expenditure report, per Gram Panchayat. <strong>Utilisation</strong> compares all-scheme planned outlay with XV Finance Commission payments (the schemes with a published expenditure feed); scheme rows marked <span class="badge warn">no feed</span> have no public expenditure data. Activity-level voucher expenditure is not published by the portal.</p>
+    <div style="overflow-x:auto">
+    <table class="data" id="reconTable">
+      <thead><tr>
+        <th>Gram Panchayat</th><th>District</th><th>FY</th>
+        <th class="num">Planned (₹)</th><th class="num">Paid — XV FC (₹)</th>
+        <th class="num">Balance (₹)</th><th>Plan utilisation</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <div class="empty-state" id="reconEmpty" hidden>No reconciliation rows for the current filters (plans are fetched for sampled GPs in this build).</div>
+  </section>
+
+  <section id="audit">
+    <h2 class="section-title">Audit Status &mdash; AuditOnline</h2>
+    <p class="section-note">Audit coverage, pending audits and audit observations per unit and financial year, from <a href="https://auditonline.gov.in" target="_blank" rel="noopener">auditonline.gov.in</a> public citizen drill-down reports — currently the <strong>Village Panchayat tier</strong> (199 GPs; ZP-tier reports are not included). <strong>Audited</strong> means an audit report exists for at least one scheme; <strong>Pending</strong> means the unit is still awaiting audit. Observations are counts as recorded by auditors (High/Moderate/Low risk where classified), and the paid column joins the eGramSwaraj figures for the same LGD unit-year when available.</p>
+    <div class="ao-year-cards" id="aoYearCards"></div>
+    <div class="toolbar no-print" style="position:static; margin-bottom:12px">
+      <div><label for="aoYearFilter">Audit year</label><br>
+        <select id="aoYearFilter"><option value="ALL">All years</option></select></div>
+      <div><label for="aoDistrictFilter">District</label><br>
+        <select id="aoDistrictFilter"><option value="ALL">All districts</option></select></div>
+      <div><label for="aoStatusFilter">Audit status</label><br>
+        <select id="aoStatusFilter">
+          <option value="ALL">All statuses</option>
+          <option value="Audited">Audited</option>
+          <option value="Pending">Pending</option>
+          <option value="observed">Has observations</option>
+          <option value="highrisk">High-risk observations</option>
+        </select></div>
+      <div><label for="aoSearch">Search</label><br>
+        <input type="search" id="aoSearch" placeholder="GP name, LGD code&hellip;"></div>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="data" id="aoTable">
+      <thead><tr>
+        <th>Unit</th><th>LGD</th><th>District</th><th>FY</th><th>Audit status</th>
+        <th>Schemes audited</th>
+        <th class="num">Observations</th><th class="num">Major</th>
+        <th class="num">High</th><th class="num">Moderate</th><th class="num">Low</th>
+        <th class="num">1st response</th><th class="num">Settlement</th>
+        <th class="num">GPDP paid (₹)</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <div class="pager no-print">
+      <button class="btn ghost" id="aoPrev" type="button">← Prev</button>
+      <span id="aoPageInfo"></span>
+      <button class="btn ghost" id="aoNext" type="button">Next →</button>
+    </div>
+    <p class="muted" id="aoCount" style="font-size:13px"></p>
+  </section>
+
+  <section id="activity-recon">
+    <h2 class="section-title">Activity-level Audit Reconciliation</h2>
+    <p class="section-note">Every GPDP activity joined with actual voucher payments by Activity Code. <strong>Sanctioned cost</strong> is the indicative cost as published in the plan (most activities publish ₹0 — those rows are flagged neutrally, not as violations). Rows show <span class="badge warn">No voucher feed</span> until voucher CSVs are ingested.</p>
+    <div class="toolbar no-print" style="position:static; margin-bottom:12px">
+      <div><label for="reconStatusFilter">Audit status</label><br>
+        <select id="reconStatusFilter"><option value="ALL">All statuses</option></select></div>
+      <div style="display:flex; gap:8px; align-items:end;">
+        <button class="btn ghost" id="exportReconCsvBtn" type="button">Export CSV</button>
+        <button class="btn ghost" id="exportReconXlsxBtn" type="button">Export Excel</button>
+      </div>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="data" id="activityReconTable">
+      <thead><tr>
+        <th>GP</th><th>FY</th><th>Activity Code</th><th>Activity</th><th>Sector</th>
+        <th class="num">Sanctioned (₹)</th><th class="num">Actual paid (₹)</th>
+        <th class="num">Variance (₹)</th><th>Vouchers</th><th>Audit observation</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <p class="muted" id="activityReconCount" style="font-size:13px"></p>
+  </section>
+
+  <section id="ledger">
+    <h2 class="section-title">Unit-wise Finance Ledger</h2>
+    <p class="section-note">Opening balance, receipts and payments per unit. Use filters above; export downloads the filtered view.</p>
+    <div style="overflow-x:auto">
+    <table class="data" id="ledgerTable">
+      <thead><tr>
+        <th>Unit</th><th>Type</th><th>District</th><th>FY</th><th>Scheme</th>
+        <th class="num">Opening (₹)</th><th class="num">Receipts (₹)</th>
+        <th class="num">Payments (₹)</th><th class="num">Closing (₹)</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <div class="pager no-print">
+      <button class="btn ghost" id="ledgerPrev" type="button">← Prev</button>
+      <span id="ledgerPageInfo"></span>
+      <button class="btn ghost" id="ledgerNext" type="button">Next →</button>
+    </div>
+  </section>
+
+  <section id="vouchers">
+    <h2 class="section-title">Voucher Transaction Ledger</h2>
+    <p class="section-note">Individual receipt/payment vouchers with payees (18-column normalized schema). Populated by ingesting browser-scraped voucher CSVs via <code>python run_audit.py</code>; until then this section stays empty by design.</p>
+    <div id="voucherBody"><div class="empty-state">No voucher data ingested yet. Run <code>scraper/browser_batch_runner.js</code> in a logged-in portal tab, then <code>python run_audit.py</code>.</div></div>
+  </section>
+
+  <section id="activities">
+    <h2 class="section-title">GPDP Activities</h2>
+    <p class="section-note">Approved plan activities with Activity Codes, themes and sectors. Indicative costs are as published in the GPDP plan; expenditure by activity is not published.</p>
+    <div class="toolbar no-print" style="position:static; margin-bottom:12px">
+      <div><label for="actUnitFilter">GP</label><br>
+        <select id="actUnitFilter"><option value="ALL">All GPs</option></select></div>
+      <div><label for="actSearch">Search activities</label><br>
+        <input type="search" id="actSearch" placeholder="Activity, code, sector&hellip;"></div>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="data" id="activityTable">
+      <thead><tr>
+        <th>Activity Code</th><th>Activity</th><th>Theme</th><th>Sector</th>
+        <th>GP</th><th>FY</th><th class="num">Indicative cost (₹)</th><th>Location</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <p class="muted" id="activityCount" style="font-size:13px"></p>
+  </section>
+
+  <section id="links">
+    <h2 class="section-title">Year-wise Unit Links</h2>
+    <p class="section-note">Direct eGramSwaraj report links for every unit and financial year — LGD code, GP profile, approved GPDP plan and receipt/expenditure accounts. Plan links need only the LGD code + year (the portal&rsquo;s <code>plan_code</code> parameter may be empty). The <strong>Accounts</strong> button opens this unit&rsquo;s own formatted ledger row (LGD-wise, for the selected year, in <a href="#ledger">Unit Ledger</a> above) — the portal&rsquo;s accounts feed itself is district- and scheme-wise with no per-unit filter, so it is kept as the secondary <strong>JSON</strong> button (raw portal data, unformatted). Data discrepancies found in the portal figures — such as utilisation over 100% — are flagged in <span class="flag-red">red</span> in the Plan vs Expenditure section above.</p>
+    <div class="toolbar no-print" style="position:static; margin-bottom:12px">
+      <div><label for="linkYearFilter">Financial year</label><br>
+        <select id="linkYearFilter"></select></div>
+      <div><label for="linkDistrictFilter">District</label><br>
+        <select id="linkDistrictFilter"><option value="ALL">All districts</option></select></div>
+      <div><label for="linkSearch">Search</label><br>
+        <input type="search" id="linkSearch" placeholder="Unit name or LGD code…"></div>
+      <p class="muted" id="linkFlagCount" style="margin:0; align-self:end; font-size:13px"></p>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="data" id="linksTable">
+      <thead><tr>
+        <th>Unit</th><th>LGD Code</th><th>Type</th><th>District</th><th>FY</th>
+        <th>Profile</th><th>Plan (GPDP)</th><th>Accounts</th><th>Audit</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    <p class="muted" id="linksCount" style="font-size:13px"></p>
+  </section>
+
+  <section id="profiles">
+    <h2 class="section-title">GP Office Profiles</h2>
+    <p class="section-note">Sarpanch / secretary / office contact details as published on eGramSwaraj (mobile numbers masked by the portal).</p>
+    <div class="profile-grid" id="profileGrid"></div>
+    <div class="empty-state" id="profileEmpty" hidden>No profiles in this build yet.</div>
+  </section>
+
+  <details class="panel no-print" id="logPanel" style="margin-top:12px">
+    <summary class="log-summary"><strong>Refresh &amp; update log</strong> — <span id="lastUpdatedLine" aria-live="polite">Last updated: —</span></summary>
+    <p class="section-note">Auto-updates <strong>weekly every Monday 03:30 UTC (≈09:00 IST)</strong> via the scheduled GitHub Action, and on demand via <strong>Refresh data</strong> in the toolbar above. Each rebuild appends a persistent entry below (<code>update_log.json</code>) — weekly builds are labelled “Weekly scheduled”. Entries marked “This browser” record refresh actions taken here and stay in this browser only.</p>
+    <ul id="refreshLogList" class="refresh-log" aria-live="polite"></ul>
+    <p id="refreshLogEmpty" class="muted" style="font-size:13px">No refresh or update entries yet.</p>
+    <button class="btn ghost" id="clearLogBtn" type="button">Clear browser entries</button>
+  </details>
+
+  <footer class="site-footer">
+    <p>Data source: <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener">eGramSwaraj</a> public reports (Receipt &amp; Expenditure Analysis; GPDP Approved Action Plan; GP Profile Details), fetched by the scheduled GitHub Action in <code>scraper/fetch_egram.py</code> and built by <code>scraper/build_database.py</code>. Figures are as published by the portal; closing balances are derived where the portal omits them (opening + receipts − payments). This is an independent citizen-analytics tool, not an official Government of Sikkim publication.</p>
+  </footer>
+</div>
+
+<button id="goTopBtn" class="go-top no-print" type="button" title="Go to top" aria-label="Go to top">⬆</button>
+
+<script src="refresh-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

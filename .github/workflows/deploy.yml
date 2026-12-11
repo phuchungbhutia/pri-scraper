@@ -25,8 +25,11 @@ jobs:
       - name: Stage site files
         run: |
           mkdir -p _site/data
-          cp index.html script.js style.css .nojekyll _site/
-          cp data/*.csv _site/data/
+          # The audit analytics dashboard (docs/) IS the site root now.
+          cp docs/index.html _site/index.html
+          cp docs/app.js docs/style.css docs/refresh-config.js _site/
+          cp docs/data/*.json _site/data/
+          cp .nojekyll _site/
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

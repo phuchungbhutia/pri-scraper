@@ -1,232 +1,261 @@
 # PRI Scraper
 
 [![CI](https://github.com/phuchungbhutia/pri-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/phuchungbhutia/pri-scraper/actions/workflows/ci.yml)
-[![Live Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://phuchungbhutia.github.io/pri-scraper/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Deploy](https://github.com/phuchungbhutia/pri-scraper/actions/workflows/deploy.yml/badge.svg)](https://github.com/phuchungbhutia/pri-scraper/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
 
-[![Stars](https://img.shields.io/github/stars/phuchungbhutia/pri-scraper?style=social)](https://github.com/phuchungbhutia/pri-scraper/stargazers)
-[![Forks](https://img.shields.io/github/forks/phuchungbhutia/pri-scraper?style=social)](https://github.com/phuchungbhutia/pri-scraper/network/members)
-[![Issues](https://img.shields.io/github/issues/phuchungbhutia/pri-scraper?color=ef4444)](https://github.com/phuchungbhutia/pri-scraper/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/phuchungbhutia/pri-scraper?color=10b981)](https://github.com/phuchungbhutia/pri-scraper/pulls)
+A Sikkim Panchayati Raj audit-analytics system: it scrapes eGramSwaraj and
+AuditOnline for every Gram Panchayat and Zilla Panchayat in Sikkim, builds a
+structured multi-year database, cross-verifies the two portals, and serves an
+interactive GitHub Pages dashboard with exports and print support.
 
-A lightweight, browser-based tool for extracting and cleaning Panchayat-related data (GPDP plans and Gram Panchayat profiles) from the [eGramSwaraj portal](https://egramswaraj.gov.in). Upload a CSV of portal URLs, scrape the pages in your browser (via a CORS proxy), then clean the structured result into a spreadsheet-ready CSV — no backend, no build step, no dependencies.
-
-- **Repository:** https://github.com/phuchungbhutia/pri-scraper
-- **Live demo / GitHub Pages:** https://phuchungbhutia.github.io/pri-scraper/
-
-> **Disclaimer:** intended for educational and research use. Scraping government or third-party data must comply with the source portal's terms of use. Sample links in `data/plan.csv` point at public eGramSwaraj pages; the tool stores nothing server-side.
+**Live dashboard:** <https://phuchungbhutia.github.io/pri-scraper/>
 
 ## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
+- [Data Coverage](#data-coverage)
 - [Tech Stack](#tech-stack)
 - [Project File Structure](#project-file-structure)
 - [Prerequisites](#prerequisites)
 - [Quick Start](#quick-start)
 - [Deployment Workflow](#deployment-workflow)
 - [Scripts Reference](#scripts-reference)
-- [Git Commit Commands](#git-commit-commands)
-- [Tutorials and Use Cases](#tutorials-and-use-cases)
-- [Resources](#resources)
-- [GitHub Stats](#github-stats)
+- [Data Dictionary](#data-dictionary)
+- [Verification](#verification)
+- [Limitations (honest scope)](#limitations-honest-scope)
+- [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [License](#license)
 - [Contact and Support](#contact-and-support)
 - [Acknowledgments](#acknowledgments)
-- [Self-Assessment](#self-assessment)
 
 ## Overview
 
-Panchayat plan/profile information on eGramSwaraj lives behind individual portal pages, which makes bulk collection tedious. PRI Scraper splits the job into two explicit, browser-side steps so each can be re-run, inspected, and debugged independently:
+Sikkim has **205 PRI units** (6 Zilla Panchayats + 199 Gram Panchayats).
+Their financial and audit data is scattered across two Government of India
+portals:
 
-| Step | Input | Output | Implemented in |
-| --- | --- | --- | --- |
-| **1. Scraping** | CSV with a header row and portal URLs in the first column | `{plan\|profile}_raw.json` — per URL: extracted HTML tables (`Tables`), source URL, raw HTML, or an error entry | `startScraping()` + `extractTables()` in `script.js` |
-| **2. Cleaning** | Tables-shaped JSON from step 1 (or any export in the same `{Tables}` shape — see Tutorials) | Profile: 15-column CSV (Sarpanch/Secretary/Office/Other). Plan: flattened label/value CSV (union of table labels as columns). Downloadable | `startCleaning()` + `cleanProfileData()` / `cleanPlanData()` in `script.js` |
+- **eGramSwaraj** (`egramswaraj.gov.in`) - receipt & expenditure, approved
+  GPDP plans, GP profiles.
+- **AuditOnline** (`auditonline.gov.in`) - audit coverage, pending audits,
+  audit observations/risk counts, and (for ZPs) the audit-report register.
 
-Step 2 (cleaning) runs fully offline in the browser. Step 1 needs internet access and fetches each target page through a CORS proxy (default AllOrigins, changeable via the `CORS_PROXY` constant) — the target URL is sent to that proxy, so pick one you trust.
-
-Sample input: `data/plan.csv` contains 205 real eGramSwaraj GPDP-plan links (header `link`) to play with. `data/profile.csv` and `data/links.csv` are empty templates — drop URLs under a header row, or just upload your own CSV in the UI.
+This project fetches all of it for Sikkim (state LGD code `11`), stores the raw
+pages, builds a normalized SQLite database plus CSV/JSON exports, and renders
+the result as a static dashboard. It is an independent citizen-analytics tool,
+not an official Government of Sikkim publication.
 
 ## Features
 
-- **CSV → raw JSON scraping** — upload a link CSV; each URL is fetched through the configured CORS proxy and its HTML tables are extracted with `DOMParser` into `{ Headers, Rows }` tables (best-effort; raw HTML is preserved alongside).
-- **JSON → cleaned CSV** — profile cleaning maps Sarpanch, Secretary, Office, and Other tables into 15 columns (names title-cased, address lines combined with "Not Available" dropped, duplicate GP attractions de-duplicated, CSV-escaped). Plan cleaning flattens each entry's label/value pairs into columns (union of labels, first-seen order) since GPDP plan pages don't share the profile layout.
-- **Transparent failures** — per-URL fetch errors are recorded in the output JSON instead of aborting the batch; invalid JSON uploads and empty downloads alert instead of failing silently.
-- **Sample data included** — `data/plan.csv` (205 links) for immediate trying-out.
-- **Zero-dependency CI** — `node --check` plus `test/smoke.mjs` (cleaner fixture tests + sample-data sanity) on every push/PR; no `package.json` needed.
-- **Workflow-based GitHub Pages** — pushes to `main` stage a minimal `_site/` (page, script, styles, sample CSVs) and deploy.
+- **Full-state coverage** - all 205 units discovered from the portals and kept
+  in `config/units.csv` / `config/units_registry.csv`.
+- **Multi-year** - financial data for the last 3 FYs, audit data for the last
+  5 FYs; year windows roll forward automatically each April.
+- **GP + ZP audit data** - AuditOnline drill-downs for the Village Panchayat
+  tier plus the Zilla Panchayat audit-report register.
+- **Cross-portal verification** - `scraper/verify_audit_sources.py` re-fetches
+  every year and checks stored data, complete audited+pending coverage, and
+  the ZP register (eGramSwaraj's audit pages call these same AuditOnline APIs).
+- **Interactive dashboard** - KPI cards, charts, filters, unit ledger,
+  plan-vs-expenditure reconciliation, activity audit, AuditOnline status with
+  GPDP-paid join, GP profiles, and year-wise portal links.
+- **Exports** - CSV and Excel for the ledger and reconciliation tables, plus
+  a print report.
+- **Red-flag review** - utilisation over 100%, schemes paid above planned,
+  high-risk audit observations, and missing plan codes are highlighted.
+- **Refresh on demand** - the dashboard's *Refresh data* button dispatches the
+  rebuild workflow through a serverless proxy (visitors need no GitHub token),
+  and the same workflow runs weekly on a schedule.
+- **Honest flags** - voucher-level expenditure is login-gated on the portal, so
+  voucher-dependent columns are clearly labelled rather than invented.
 
-Known limits, stated plainly: table extraction assumes the target page presents data in HTML `<table>` elements — pages that don't will yield empty `Tables` (raw HTML is still saved for manual follow-up) — and Plan cleaning is generic label/value flattening rather than a fixed GPDP schema (portal plan pages vary), so expect some housekeeping columns on heterogeneous batches.
+## Data Coverage
+
+| Dataset | Source | Years | Granularity |
+| --- | --- | --- | --- |
+| Receipt & expenditure | eGramSwaraj `recExpVpNew` / `recExpZpNew` (scheme 3287) | 2024-25, 2025-26, 2026-27 | Unit x FY x scheme |
+| GPDP approved plans + activities | eGramSwaraj `approveactionforgpdp.do` | 2024-25, 2025-26, 2026-27 | Unit x FY (activity rows) |
+| GP profiles | eGramSwaraj `getZpProfileDetails.do` | current | Unit |
+| Audit status / observations | AuditOnline `gpLevelDataForExcelDownload.htm` (GP tier) | 2022-23 ... 2026-27 | Unit x FY x type |
+| ZP audit-report register | AuditOnline `dpWithAuditReportGeneratedDetailByState.htm` | 2022-23 ... 2026-27 | ZP x FY |
+
+Latest verified build: **615 finance rows, 595 plans, 37,865 activities,
+1,025 audit unit-year rows, 1,802 audit observation rows, 199 profiles**.
 
 ## Tech Stack
 
-| Layer | Technology |
-| --- | --- |
-| UI | Vanilla HTML + CSS (`index.html`, `style.css`) |
-| Logic | Vanilla JavaScript (`script.js`): `fetch`, `FileReader`, `DOMParser`, `Blob` downloads |
-| CORS proxy (step 1 only) | AllOrigins by default (`CORS_PROXY` constant in `script.js`); any `PREFIX + encodeURIComponent(url)` proxy works |
-| Tests | Node.js >= 18 built-ins only (`node:vm` smoke harness in `test/smoke.mjs`) |
-| Hosting / CI | GitHub Pages via Actions; GitHub Actions CI (Node 20) |
-
-No build step, no bundler, no runtime dependencies.
+- Python 3.12 - `requests`, `beautifulsoup4`
+- SQLite (`data/audit_db.sqlite`)
+- Vanilla HTML/CSS/JS dashboard with Chart.js and SheetJS (CDN)
+- GitHub Actions (CI, Pages deploy, weekly scrape & rebuild)
+- Cloudflare Worker (optional refresh proxy)
 
 ## Project File Structure
 
-```text
-pri-scraper/
-├── .github/workflows/
-│   ├── ci.yml                   # node --check + smoke tests on push/PR
-│   └── deploy.yml               # stage _site/ and deploy GitHub Pages
-├── data/
-│   ├── plan.csv                 # 205 sample eGramSwaraj GPDP links (header: link)
-│   ├── profile.csv              # empty template — add header + URLs, or upload your own CSV
-│   └── links.csv                # empty template (same as above)
-├── test/
-│   └── smoke.mjs                # zero-dependency cleaner + sample-data tests
-├── index.html                   # UI: scraping panel, cleaning panel, output box
-├── script.js                    # scraping, table extraction, cleaning, download logic
-├── style.css                    # page styling
-├── .nojekyll                    # bypass Jekyll processing (legacy Pages artifact)
-├── LICENSE                      # MIT
-└── README.md
 ```
-
-Optional local-only folders (`output/`, `data/scraped/`) are git-ignored scratch space if you prefer saving intermediate files next to your clone; nothing in the app requires them.
+pri-scraper/
+├── config/                    # unit registry, plan codes
+├── scraper/
+│   ├── fetch_egram.py         # eGramSwaraj accounts/plans/profiles
+│   ├── fetch_auditonline.py   # AuditOnline GP drill-downs + ZP register
+│   ├── verify_audit_sources.py# cross-year audit verification
+│   ├── build_database.py      # SQLite + CSV + dashboard JSON builder
+│   ├── discover_sikkim_units.py
+│   ├── verify_and_update_links.py
+│   └── browser_batch_runner.js# in-portal voucher scrape (login-gated)
+├── run_audit.py               # ingest voucher downloads -> rebuild -> publish
+├── docs/                      # the dashboard (site root)
+│   ├── index.html / app.js / style.css / refresh-config.js
+│   └── data/                  # generated JSON partitions
+├── proxy/                     # serverless refresh proxy (Cloudflare Worker)
+├── test/validate_data.py      # committed-data checks (run by CI)
+├── data/
+│   ├── raw/                   # downloaded pages (gitignored, regenerable)
+│   ├── clean/                 # normalized CSVs
+│   └── audit_db.sqlite        # consolidated database
+├── .github/workflows/         # ci.yml, deploy.yml, scrape_and_build.yml
+├── requirements.txt
+└── troubleshoot.md
+```
 
 ## Prerequisites
 
-- A modern browser (Chrome, Firefox, Edge, Safari) — for using the tool there is nothing to install.
-- Internet access for step 1 (scraping fetches go through the CORS proxy). Step 2 (cleaning) works fully offline.
-- Node.js >= 18 **only** if you want to run the smoke tests or CI checks locally. There is no `package.json` and nothing to `npm install`.
+- Python 3.12+
+- Internet access to the two portals
+- Optional: Node.js 20+ for the dashboard syntax checks / in-portal runner
+- Optional: a Cloudflare account for the refresh proxy
 
 ## Quick Start
 
-Fastest path — use the live demo, no clone needed:
-
-1. Open https://phuchungbhutia.github.io/pri-scraper/
-2. In **1. Scraping**: upload a CSV (header row + URLs in the first column, e.g. `data/plan.csv` from this repo), pick Plan/Profile, click **Start Scraping** → downloads `{type}_raw.json`.
-3. In **2. Cleaning**: upload that JSON, keep type **Profile**, click **Clean JSON to CSV** → review the output box, then **Download CSV**.
-
-Locally:
-
-```powershell
+```bash
 git clone https://github.com/phuchungbhutia/pri-scraper.git
 cd pri-scraper
-# Serve (recommended over file:// so fetch/FileReader behave consistently):
-python -m http.server 8000
-# then open http://localhost:8000/
+python -m pip install -r requirements.txt
+
+# 1. Fetch data (skip steps whose raw files already exist)
+python scraper/fetch_egram.py
+python scraper/fetch_auditonline.py
+
+# 2. Cross-verify audit data across all years
+python scraper/verify_audit_sources.py
+
+# 3. Build SQLite + CSV + dashboard JSON
+python scraper/build_database.py
+
+# 4. Serve the dashboard (fetch needs http://, not file://)
+python -m http.server 8777
+# open http://localhost:8777/docs/
 ```
 
-Cheapest verification that the code is intact (no browser needed):
-
-```powershell
-node --check script.js
-node test/smoke.mjs
-```
-
-Expected: no errors from `--check`, then `✔ All smoke checks passed.`
+All fetch scripts are resumable: existing raw files are skipped unless
+`--force` is passed.
 
 ## Deployment Workflow
 
-GitHub Pages (workflow build — repo Pages source is set to "GitHub Actions"):
+- **Pages** (`deploy.yml`) - on every push to `main`, stages `docs/` as the
+  site root and deploys it.
+- **Weekly rebuild** (`scrape_and_build.yml`) - Monday 03:30 UTC (~09:00 IST)
+  plus manual dispatch. Fetches eGramSwaraj and AuditOnline, verifies the
+  audit data, rebuilds, and commits the updated dataset.
+- **Refresh button** - dispatches `scrape_and_build.yml` through
+  `proxy/worker.js` (setup in `proxy/README.md`); the GitHub token lives only
+  as a Worker secret, never in the browser.
 
-1. Push to `main`.
-2. `.github/workflows/deploy.yml` checks out the repo, stages `_site/` (`index.html`, `script.js`, `style.css`, `.nojekyll`, `data/*.csv`), uploads it as the Pages artifact, and deploys.
-3. Live within a minute at https://phuchungbhutia.github.io/pri-scraper/
-
-Every push/PR also runs `.github/workflows/ci.yml` (syntax check + smoke tests). Manual redeploy: `gh workflow run deploy.yml --ref main`.
+```bash
+# one-command local cycle (ingest voucher downloads -> rebuild -> optional publish)
+python run_audit.py --publish
+```
 
 ## Scripts Reference
 
-| File / function | Purpose | Inputs → outputs |
+| Script | Purpose |
+| --- | --- |
+| `scraper/fetch_egram.py` | Accounts, plans, profiles for all units (`--years`, `--sample`, `--skip-plans`, `--no-discover`) |
+| `scraper/fetch_auditonline.py` | AuditOnline GP drill-downs + ZP register (`--years`, `--force`, `--skip-zp`) |
+| `scraper/verify_audit_sources.py` | Re-fetch and verify every audit year; writes `docs/data/audit_verification.json` |
+| `scraper/build_database.py` | Parse raw data -> SQLite, CSVs, dashboard JSON, update log |
+| `scraper/discover_sikkim_units.py` | Rebuild the 205-unit registry from the portals |
+| `scraper/verify_and_update_links.py` | Health-check unit report links |
+| `scraper/browser_batch_runner.js` | In-portal voucher scrape (login-gated, clearly labelled) |
+| `run_audit.py` | Ingest Downloads -> 18-column voucher normalization -> rebuild -> optional git publish |
+| `test/validate_data.py` | Validate the committed dashboard dataset (CI) |
+
+## Data Dictionary
+
+SQLite tables in `data/audit_db.sqlite`:
+
+| Table | Rows | Content |
 | --- | --- | --- |
-| `startScraping()` (`script.js`) | Fetch every URL from the uploaded CSV through `CORS_PROXY` | CSV file → downloads `{type}_raw.json`; per-URL errors recorded, batch continues |
-| `extractTables(html, url)` (`script.js`) | Best-effort HTML → Tables conversion | HTML string → `{ url, Source_URL, Tables: [{Headers, Rows}], rawHtml }` |
-| `startCleaning()` (`script.js`) | Parse uploaded JSON, dispatch to the profile/plan cleaner | JSON file → cleaned CSV in the output box (`window.cleanedCSV`) |
-| `cleanProfileData(data)` (`script.js`) | Map Tables-shaped entries to the 15-column profile CSV | `[{Source_URL/url, Tables[]}]` → CSV text (header + one row per entry) |
-| `cleanPlanData(data)` (`script.js`) | Generic plan cleaner: flatten label/value pairs into union-of-labels columns (first-seen order, first value wins) | `[{Source_URL/url, Tables[]}]` → CSV text (header + one row per entry) |
-| `downloadCSV()` (`script.js`) | Save the cleaned CSV | `window.cleanedCSV` → `cleaned_output.csv` download |
-| `test/smoke.mjs` | Zero-dep tests: cleaner fixtures + `data/plan.csv` sanity | Run with `node test/smoke.mjs`; exits non-zero on failure |
-| `CORS_PROXY` constant (`script.js`) | Proxy prefix for step 1 fetches | Default `https://api.allorigins.win/raw?url=`; change to any equivalent proxy |
+| `accounts` | 615 | Receipt/expenditure per unit x FY x scheme |
+| `plans` | 595 | GPDP plan totals per unit x FY |
+| `activities` | 37,865 | GPDP activities (code, theme, sector, indicative cost) |
+| `profiles` | 199 | GP office contacts |
+| `reconciliation` | 595 | Plan outlay vs payments, utilisation % |
+| `auditonline_status` | 1,025 | Audit status, observations, risk counts per unit x FY |
+| `auditonline_observations` | 1,802 | Observation category/sub-category detail |
+| `activity_reconciliation` | 37,865 | Activity vs voucher audit flags |
+| `vouchers` | 0 | Login-gated portal data; empty until a logged-in scrape is ingested |
 
-Inputs the cleaner expects: top-level array of entries, each with `Tables` (array of `{ Headers: [...], Rows: [[label, value], ...] }` where `Headers[0]` names the table — Sarpanch/Secretary/Office/Other) and a `Source_URL` (falls back to `url`).
+Dashboard partitions live in `docs/data/*.json` (same content, plus
+`links.json`, `units.json`, `summary.json`, `update_log.json` and
+`audit_verification.json`).
 
-## Git Commit Commands
+## Verification
 
-Recent history uses plain imperative messages; conventional prefixes (`fix:`, `feat:`, `docs:`) are welcome.
+`python scraper/verify_audit_sources.py` re-fetches AuditOnline for every year
+and asserts:
 
-```powershell
-git checkout -b feat/plan-cleaner
-# ...edit script.js / index.html...
-node --check script.js
-node test/smoke.mjs
-git add script.js index.html test/
-git commit -m "feat: add plan cleaning"
-git push -u origin feat/plan-cleaner
-gh pr create --fill
-```
+1. Stored GP audited/pending lists equal the live portal lists.
+2. Audited + pending covers all 199 GPs exactly once per year.
+3. The ZP register matches the stored ZP rows.
 
-## Tutorials and Use Cases
+Last run: **all 5 years PASS** (2022-23: 186 audited/13 pending; 2023-24:
+199/0; 2024-25: 199/0; 2025-26: 109/90; 2026-27: 0/199). eGramSwaraj's audit
+pages call these same AuditOnline APIs, so this verifies both portals'
+audit figures.
 
-**1. Scrape a batch of GPDP plan pages.** Download `data/plan.csv` (or build your own CSV: header row `link`, one portal URL per row in column 1), upload it in step 1 with type **Plan**, and save the resulting `plan_raw.json`. Each entry keeps its raw HTML, so pages without HTML tables can still be mined by hand.
+## Limitations (honest scope)
 
-**2. Clean profile JSON offline.** Take any Tables-shaped export (e.g. from step 1 with type Profile, or JSON saved from the portal's own tabular views matching the shape in *Scripts Reference*), upload it in step 2, and download the 15-column CSV — Sarpanch/Secretary contacts, office address/phone/email, website, nearest bus stop and distance, home-stay flag, GP attractions.
+- AuditOnline GP data covers the **Village Panchayat tier**; ZP coverage is
+  the audit-report register (audit period, schedule, schemes).
+- Voucher-level expenditure by activity is **login-gated** on eGramSwaraj, so
+  voucher-dependent features stay empty until a logged-in scrape is ingested.
+- Scheme 3744 returns no Sikkim rows; the pipeline records that rather than
+  hiding it.
+- FY 2026-27 audits have not started (all 199 GPs pending as of this build);
+  2 GP plan pages return 404 on the portal for 2026-27.
+- AuditOnline's summary pages are bot-guarded; only the public drill-down JSON
+  is used.
+- Indicative activity costs are mostly ₹0 as published by the portal; these
+  are flagged neutrally, never as violations.
 
-**3. Swap the CORS proxy.** If AllOrigins is rate-limited, edit the `CORS_PROXY` constant at the top of `script.js` to any service shaped as `PREFIX + encodeURIComponent(targetURL)` and redeploy (or just reload via a local server). Reminder: target URLs are sent to that proxy.
+## Troubleshooting
 
-**4. Verify changes without a browser.** `node --check script.js && node test/smoke.mjs` exercises the cleaner against fixtures (including sparse entries with missing `Source_URL`/`Headers`) and validates the sample CSV — the same checks CI runs.
-
-## Resources
-
-- [eGramSwaraj portal](https://egramswaraj.gov.in) — the data source this tool targets
-- [MDN: DOMParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) — HTML table extraction
-- [MDN: FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) — in-browser file uploads
-- [AllOrigins](https://allorigins.win/) — default CORS proxy (alternatives: any `PREFIX + encodeURIComponent(url)` service)
-- [GitHub Pages with Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
-
-## GitHub Stats
-
-[![Stars](https://img.shields.io/github/stars/phuchungbhutia/pri-scraper?style=social)](https://github.com/phuchungbhutia/pri-scraper/stargazers)
-[![Forks](https://img.shields.io/github/forks/phuchungbhutia/pri-scraper?style=social)](https://github.com/phuchungbhutia/pri-scraper/network/members)
-[![Issues](https://img.shields.io/github/issues/phuchungbhutia/pri-scraper?color=ef4444)](https://github.com/phuchungbhutia/pri-scraper/issues)
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=phuchungbhutia&repo=pri-scraper&theme=github_dark&show_owner=true" alt="Repository Pin" />
-
-Activity: [Pulse](https://github.com/phuchungbhutia/pri-scraper/pulse) · [Commits](https://github.com/phuchungbhutia/pri-scraper/commits/main) · [Contributors](https://github.com/phuchungbhutia/pri-scraper/graphs/contributors)
+See [troubleshoot.md](troubleshoot.md) for every problem encountered during
+development and its fix (CORS proxies, session quirks, plan_code, AuditOnline
+bot guard, ZP tier, tokenless refresh, and more).
 
 ## Contributing
 
-1. Fork, branch from `main`, keep changes focused.
-2. Quality gate before opening a PR: `node --check script.js` and `node test/smoke.mjs` must pass, and the CI workflow must be green. Add a smoke fixture when you touch `cleanProfileData`.
-3. Don't commit secrets or generated artifacts (`_site/`, scraped output dumps) — see `.gitignore`.
-4. Hit a scraping/cleaning/deploy problem? Check [troubleshoot.md](troubleshoot.md) first; add an entry (Problem → Cause → Fix) when you solve something new.
-5. PRs: describe the change and how you verified it in a real browser (the Node smoke tests cover the cleaner only — `DOMParser`/`fetch` paths need a manual browser check).
+1. Fork the repository and create a branch.
+2. Keep changes consistent with the existing style.
+3. Run `python test/validate_data.py` and `node --check docs/app.js`.
+4. Open a pull request describing the change.
 
 ## License
 
-Distributed under the [MIT License](LICENSE). eGramSwaraj/Panchayat data itself belongs to its respective publishers; respect the portal's terms when collecting it.
+MIT - see [LICENSE](LICENSE).
 
 ## Contact and Support
 
-- Maintainer: [@phuchungbhutia](https://github.com/phuchungbhutia)
-- Issues: https://github.com/phuchungbhutia/pri-scraper/issues
-- Live demo: https://phuchungbhutia.github.io/pri-scraper/
+- GitHub: [@phuchungbhutia](https://github.com/phuchungbhutia)
+- Issues: <https://github.com/phuchungbhutia/pri-scraper/issues>
 
 ## Acknowledgments
 
-- Ministry of Panchayati Raj / eGramSwaraj — the public portal whose plan and profile pages this tool targets.
-- AllOrigins — default CORS proxy for the fetching step.
-- Contributors maintaining the sample link lists and cleaner mappings.
-
-<details>
-<summary>Self-assessment</summary>
-
-- [x] All meta-prompt sections present in order (title/tagline, badges, repo + live URLs, TOC, overview, features, tech stack, real file tree, prerequisites, quick start, deployment workflow, scripts reference, commit commands/convention, tutorials, resources, GitHub stats, contributing, license, contact, acknowledgments).
-- [x] Badges resolve: CI badge (workflow exists), live-site/license/stars/forks/issues/PR shields, pin card.
-- [x] Commands copied from the actual repo (`node --check script.js`, `node test/smoke.mjs`, workflow names); sample size verified against `data/plan.csv` (205 links) on 2026-12-10.
-- [x] Assumptions stated: MIT license added (none existed; README badge previously linked to a missing file); Pages switched from legacy branch builds to workflow deploys; scraping requires a third-party CORS proxy (target URLs leave the browser via that proxy) — the old "100% offline-capable" claim was corrected (only cleaning is offline); Plan cleaning is implemented as generic label/value flattening (`cleanPlanData`) because GPDP plan pages have no single fixed layout to target, and table extraction is best-effort; the `DOMParser` extraction → cleaner chain was additionally verified under jsdom (10 checks, throwaway harness), while real-browser `fetch`/download mechanics still warrant one manual pass.
-- [x] No vendored `skills/` (this repo's workflow doesn't use agent skills).
-
-</details>
+- eGramSwaraj and AuditOnline (Ministry of Panchayati Raj) for the public data.
+- Sikkim Rural Development Department / Panchayati Raj institutions.
+- Open-source libraries used here: requests, BeautifulSoup, Chart.js, SheetJS.

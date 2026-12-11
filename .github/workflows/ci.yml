@@ -13,13 +13,30 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Compile Python pipeline
+        run: python -m py_compile scraper/*.py run_audit.py
+
+      - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Syntax-check script.js
-        run: node --check script.js
+      - name: Syntax-check dashboard app.js
+        run: node --check docs/app.js
 
-      - name: Cleaner + sample-data smoke tests
-        run: node test/smoke.mjs
+      - name: Syntax-check refresh config and proxy worker
+        run: |
+          node --check docs/refresh-config.js
+          cp proxy/worker.js "$RUNNER_TEMP/worker.mjs"
+          node --check "$RUNNER_TEMP/worker.mjs"
+
+      - name: Validate committed dashboard data
+        run: python test/validate_data.py

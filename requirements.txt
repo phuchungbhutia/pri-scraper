@@ -1,0 +1,5 @@
+# Python dependencies for the eGramSwaraj audit pipeline (scraper/ + run_audit.py).
+# Deliberately minimal: the server-side pipeline uses only requests + BeautifulSoup.
+# (pandas is NOT required — normalization is stdlib csv/dicts.)
+requests>=2.31.0
+beautifulsoup4>=4.12.0

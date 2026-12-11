@@ -26,3 +26,20 @@ package-lock.json
 
 # Pages deploy staging dir (built by .github/workflows/deploy.yml)
 _site/
+
+# --- Audit pipeline (scraper/, run_audit.py) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+# Downloaded browser-scrape staging (run_audit.py ingests from ~/Downloads)
+*.download
+# Raw portal downloads (regenerable via fetch_egram.py / fetch_auditonline.py)
+/data/raw/
+# Cloudflare Worker local state/secrets (proxy/refresh; secret is GH_TOKEN)
+.wrangler/
+.dev.vars
+.dev.vars.*
+# Note: data/raw/, data/clean/, data/audit_db.sqlite and docs/data/*.json are
+# versioned on purpose — they are the published dataset the dashboard serves.

@@ -1,0 +1,70 @@
+name: 🔄 Scrape eGramSwaraj & Rebuild Audit DB
+
+on:
+  schedule:
+    # Weekly, Monday 03:30 UTC (~09:00 IST) — portal data rarely changes faster
+    - cron: "30 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "Financial years to fetch (space-separated). Leave empty for the last 3 FYs ending with the current FY (rolls forward automatically each April)."
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-and-build
+  cancel-in-progress: false
+
+jobs:
+  scrape-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch latest data from eGramSwaraj
+        run: |
+          YEARS="${{ inputs.years }}"
+          if [ -z "$YEARS" ]; then
+            y=$(date -u +%Y); m=$(date -u +%-m)
+            if [ "$m" -lt 4 ]; then y=$((y-1)); fi
+            YEARS="$((y-2))-$((y-1)) $((y-1))-$y $y-$((y+1))"
+          fi
+          echo "Fetching financial years: $YEARS"
+          python scraper/fetch_egram.py --years $YEARS --no-discover
+
+      - name: Fetch AuditOnline audit status (Sikkim)
+        run: python scraper/fetch_auditonline.py
+
+      - name: Cross-verify audit data (both portals' source)
+        run: python scraper/verify_audit_sources.py
+
+      - name: Rebuild SQLite DB, CSVs & dashboard JSON
+        env:
+          PRI_UPDATE_SOURCE: ${{ github.event_name }}
+          PRI_UPDATE_ACTOR: ${{ github.actor }}
+        run: python scraper/build_database.py
+
+      - name: Commit updated data (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/ config/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "chore(audit): refresh eGramSwaraj data & dashboard ($(date -u +%F))"
+            git push
+          fi

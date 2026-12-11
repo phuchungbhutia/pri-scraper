@@ -1,0 +1,21 @@
+# Cloudflare Worker configuration for proxy/worker.js
+# The GitHub credential is NOT stored here. Set it as a Worker secret:
+#   npx wrangler secret put GH_TOKEN
+name = "pri-scraper-refresh-proxy"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+GH_OWNER = "phuchungbhutia"
+GH_REPO = "pri-scraper"
+GH_WORKFLOW = "scrape_and_build.yml"
+GH_REF = "main"
+ALLOWED_ORIGINS = "https://phuchungbhutia.github.io,http://localhost:8777,http://127.0.0.1:8777"
+RATE_LIMIT_PER_IP_PER_HOUR = "5"
+RATE_LIMIT_GLOBAL_PER_DAY = "20"
+
+# Optional KV rate-limit store. Create it, then uncomment and set the id:
+#   npx wrangler kv namespace create RATE_LIMIT_KV
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "REPLACE_WITH_KV_NAMESPACE_ID"

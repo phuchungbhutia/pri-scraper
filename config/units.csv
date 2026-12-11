@@ -1,0 +1,206 @@
+unit_id,unit_name,unit_type,district,state_code
+216,Gangtok District,ZP,Gangtok,11
+254780,Bhusuk Naitam,GP,Gangtok,11
+254717,Byeng Phegyong,GP,Gangtok,11
+276337,Chisopani,GP,Gangtok,11
+257847,Dung Dung Thasa,GP,Gangtok,11
+254738,Gnathang,GP,Gangtok,11
+254747,Khamdong,GP,Gangtok,11
+257846,Kopibari Syari,GP,Gangtok,11
+257833,Kyongnosla,GP,Gangtok,11
+254764,Luing Parbing,GP,Gangtok,11
+254773,Martam Nazitam,GP,Gangtok,11
+254781,Namli,GP,Gangtok,11
+257845,Nandok Saramsa,GP,Gangtok,11
+254830,Patuk Singbel,GP,Gangtok,11
+254797,Rakdong Tintek,GP,Gangtok,11
+254801,Ranka,GP,Gangtok,11
+254803,Rawatey Rumtek,GP,Gangtok,11
+254805,Rey Mendu,GP,Gangtok,11
+254846,Rongay Tathangchen,GP,Gangtok,11
+254819,Samdong Kambel,GP,Gangtok,11
+254820,Samlik Marchak,GP,Gangtok,11
+254829,Simik Lingzey,GP,Gangtok,11
+254833,Sirwani,GP,Gangtok,11
+254860,Tumin,GP,Gangtok,11
+219,Gyalshing District,ZP,Gyalshing,11
+254709,Arithang Chongrong,GP,Gyalshing,11
+300095,Begha,GP,Gyalshing,11
+300100,Berfok Chandabong,GP,Gyalshing,11
+254718,Bermiok Barthang,GP,Gyalshing,11
+254712,Bongten Sapong,GP,Gyalshing,11
+254724,Chingthang,GP,Gyalshing,11
+254730,Darap Singpheng,GP,Gyalshing,11
+254731,Dentam,GP,Gyalshing,11
+254733,Dhupidara Narkhola,GP,Gyalshing,11
+254737,Gerethang,GP,Gyalshing,11
+254739,Gyalshing Omchung,GP,Gyalshing,11
+254740,Hee,GP,Gyalshing,11
+254744,Karmatar Gitang,GP,Gyalshing,11
+254743,Karzi Mangnam,GP,Gyalshing,11
+254851,Khechodpalri,GP,Gyalshing,11
+254749,Kongri Labdang,GP,Gyalshing,11
+254755,Lingchom Tikjya,GP,Gyalshing,11
+254770,Maneybung,GP,Gyalshing,11
+254791,Martam,GP,Gyalshing,11
+254774,Meli Aching,GP,Gyalshing,11
+300089,Nambu Sindrabong,GP,Gyalshing,11
+257848,Pecherek Hee Patal,GP,Gyalshing,11
+276336,Rimbi Tingbrum,GP,Gyalshing,11
+254824,Sangkhu Radukhandu,GP,Gyalshing,11
+254825,Sardung Lungzik,GP,Gyalshing,11
+254832,Singyang Chumbung,GP,Gyalshing,11
+276338,Sopakha,GP,Gyalshing,11
+254845,Tashiding,GP,Gyalshing,11
+300082,Thingling,GP,Gyalshing,11
+300094,Tikjuk Kyongsa,GP,Gyalshing,11
+254867,Yangten,GP,Gyalshing,11
+254868,Yangthang,GP,Gyalshing,11
+254869,Yuksom,GP,Gyalshing,11
+217,Mangan District,ZP,Mangan,11
+254713,Barfok Lingdong,GP,Mangan,11
+254859,Chungthang,GP,Mangan,11
+254741,Hee Gyathang,GP,Mangan,11
+254742,Kabi Rongpa,GP,Mangan,11
+254750,Lachen Dzumsa,GP,Mangan,11
+254751,Lachung Dzumsa,GP,Mangan,11
+276335,Lingchom Tingda,GP,Mangan,11
+254756,Lingdok Nampong,GP,Mangan,11
+254760,Lingthem Lingdem,GP,Mangan,11
+254765,Lum Gor Sangtok,GP,Mangan,11
+254853,Mangshila Tibuk,GP,Mangan,11
+254776,Men Rongong,GP,Mangan,11
+254782,Namok Swayem,GP,Mangan,11
+254784,Navey Shotak,GP,Mangan,11
+254790,Passingdang Saffo,GP,Mangan,11
+254793,Phensang,GP,Mangan,11
+254800,Ramthang Tanyak,GP,Mangan,11
+254808,Ringhim Nampatam,GP,Mangan,11
+254813,Rongong Tumlong,GP,Mangan,11
+254816,Sakyong Pentong,GP,Mangan,11
+254827,Shipgyer,GP,Mangan,11
+254826,Singhik,GP,Mangan,11
+257850,Tingchim Chadey,GP,Mangan,11
+254855,Tingvong,GP,Mangan,11
+254858,Toong Naga,GP,Mangan,11
+218,Namchi District,ZP,Namchi,11
+254711,Assangthang,GP,Namchi,11
+254714,Barfung Zarung,GP,Namchi,11
+254715,Barnayak Tokal,GP,Namchi,11
+254716,Ben Namprik,GP,Namchi,11
+276342,Boomtar Salleybong,GP,Namchi,11
+254719,Borong Phamthang,GP,Namchi,11
+254726,Chuba Phong,GP,Namchi,11
+254729,Damthang,GP,Namchi,11
+300194,Denchung,GP,Namchi,11
+300196,Kamrang,GP,Namchi,11
+257853,Karek Kabrey,GP,Namchi,11
+254779,Kateng Pamphok,GP,Namchi,11
+254746,Kewzing Bakhim,GP,Namchi,11
+254778,Kitam Manpur,GP,Namchi,11
+254758,Kolthang Tokday,GP,Namchi,11
+254752,Lamting Tingmo,GP,Namchi,11
+254754,Legship,GP,Namchi,11
+254757,Lingi,GP,Namchi,11
+254766,Lungchok Kamarey,GP,Namchi,11
+254769,Mamley,GP,Namchi,11
+254772,Maniram Phalidara,GP,Namchi,11
+254775,Mellidara Paiyong,GP,Namchi,11
+257852,Mikkhola Singithang,GP,Namchi,11
+300187,Nagi Ruchung,GP,Namchi,11
+254783,Namphing,GP,Namchi,11
+254771,Namthang Maneydara,GP,Namchi,11
+254785,Niya Mangzing,GP,Namchi,11
+254788,Paiyong,GP,Namchi,11
+254792,Perbing Dovan,GP,Namchi,11
+254794,Poklok,GP,Namchi,11
+254796,Rabong Khop,GP,Namchi,11
+254798,Ralong Namlung,GP,Namchi,11
+254799,Rameng Nizrameng,GP,Namchi,11
+254802,Rateypani,GP,Namchi,11
+300088,Ravong Barfung,GP,Namchi,11
+254811,Rong Bul,GP,Namchi,11
+300189,Sadam Rabitar,GP,Namchi,11
+254817,Salghari,GP,Namchi,11
+254823,Sanganath,GP,Namchi,11
+300093,Sangmo Rankay,GP,Namchi,11
+254835,Sorok Shyampani,GP,Namchi,11
+254836,Sripatam Gagyong,GP,Namchi,11
+254815,Sukrabarey Suntaley,GP,Namchi,11
+254839,Sumbuk Kartikey,GP,Namchi,11
+254843,Tangzi Bikmat,GP,Namchi,11
+254844,Tarku,GP,Namchi,11
+254848,Temi,GP,Namchi,11
+254854,Tingrithang,GP,Namchi,11
+254856,Tinik Chisopani,GP,Namchi,11
+254857,Tinkitam Rayong,GP,Namchi,11
+254861,Turuk Ramabung,GP,Namchi,11
+254862,Turung Mamring,GP,Namchi,11
+254864,Wok Omchu,GP,Namchi,11
+254866,Yangang Rangang,GP,Namchi,11
+300083,Pakyong District,ZP,Pakyong,11
+254706,Aho Yangtam,GP,Pakyong,11
+254707,Amba,GP,Pakyong,11
+254708,Aritar,GP,Pakyong,11
+254710,Assam Lingzey,GP,Pakyong,11
+254761,Bering Tareythang,GP,Pakyong,11
+257843,Budang Kamerey,GP,Pakyong,11
+254721,Central Pendam,GP,Pakyong,11
+254787,Chalamthang Pacheykhani,GP,Pakyong,11
+254727,Chujachen,GP,Pakyong,11
+254735,Dolepchen,GP,Pakyong,11
+254736,East Pendam,GP,Pakyong,11
+254753,Latuk Barapathing,GP,Pakyong,11
+254759,Lingtam Phadamchen,GP,Pakyong,11
+254850,Linkey Parakha,GP,Pakyong,11
+254745,Namcheybong,GP,Pakyong,11
+257844,Pachey Samsing,GP,Pakyong,11
+254789,Pakyong Yaakten,GP,Pakyong,11
+254795,Premlakha Subaneydara,GP,Pakyong,11
+254804,Regoh,GP,Pakyong,11
+254806,Rhenock,GP,Pakyong,11
+254809,Riwa Machong,GP,Pakyong,11
+254810,Rolep Lamaten,GP,Pakyong,11
+254812,Rongli Chengeylakha,GP,Pakyong,11
+254837,Sudunglakha,GP,Pakyong,11
+254840,Sumin Lingzey,GP,Pakyong,11
+254723,Tarpin,GP,Pakyong,11
+254847,Taza,GP,Pakyong,11
+254865,West Pendam,GP,Pakyong,11
+300084,Soreng District,ZP,Soreng,11
+300092,Bara Samdong Boom Reshi,GP,Soreng,11
+276343,Bhudang,GP,Soreng,11
+254720,Burikhop,GP,Soreng,11
+254722,Chakung,GP,Soreng,11
+254725,Chota Samdong Arubotey,GP,Soreng,11
+254728,Chumbong,GP,Soreng,11
+254732,Deythang,GP,Soreng,11
+254734,Dodak,GP,Soreng,11
+254821,Gelling Baiguney,GP,Soreng,11
+257849,Karthok Bojek,GP,Soreng,11
+254748,Khaniserbong Suntoley,GP,Soreng,11
+254763,Lower Fambong,GP,Soreng,11
+300285,Lower Timburbong,GP,Soreng,11
+254762,Lungchok Salyangdang,GP,Soreng,11
+254767,Mabong Segeng,GP,Soreng,11
+254768,Malbasay,GP,Soreng,11
+276344,Mangsari Mangarjung,GP,Soreng,11
+254777,Mendogaon Berbotey,GP,Soreng,11
+254786,Okhrey,GP,Soreng,11
+276340,Parengoan Gp,GP,Soreng,11
+254807,Ribdi Bhareng,GP,Soreng,11
+254814,Rumbuk,GP,Soreng,11
+254818,Samdong Sribadam,GP,Soreng,11
+276341,Samsing Pipalay,GP,Soreng,11
+254822,Sangadorji,GP,Soreng,11
+300590,Sapreynaghi,GP,Soreng,11
+254828,Siktam Tikpur,GP,Soreng,11
+254831,Singling,GP,Soreng,11
+254834,Soreng,GP,Soreng,11
+254838,Suldung Kamling,GP,Soreng,11
+254841,Tadong Rinchenpong,GP,Soreng,11
+254842,Takothang,GP,Soreng,11
+254849,Tharpu,GP,Soreng,11
+254863,Upper Thambong,GP,Soreng,11
+254852,Upper Timburbong,GP,Soreng,11
+254870,Zoom,GP,Soreng,11
