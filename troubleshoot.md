@@ -171,3 +171,14 @@ Found during the 2026-12-10 repo repair; see `README.md` for normal usage.
 ---
 
 *Last updated 2026-12-11 alongside the multi-year audit pipeline (GP + ZP), AuditOnline integration and verification, tokenless refresh proxy, and the dashboard-as-root rewrite. Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+
+
+---
+
+## 8. githubfixer verification pass (2026-12-12)
+
+### 8.1 Thin lint workflow added alongside the full CI pipeline
+- **Problem:** CI existed (`.github/workflows/ci.yml`) but there was no lightweight `lint.yml` gate; syntax regressions only surfaced inside the full pipeline run.
+- **Cause:** the original repair pass optimised for one comprehensive workflow.
+- **Fix:** added `.github/workflows/lint.yml` (byte-compile plus the existing py_compile, node --check and test/validate_data.py) so a fast, focused check runs on every push and pull request next to the full pipeline, which still regenerates outputs.
+- Re-verified in the 2026-12-12 githubfixer pass across all 11 assigned repositories; see the lint workflow runs for the live result.

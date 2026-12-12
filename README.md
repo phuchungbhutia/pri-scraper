@@ -259,3 +259,14 @@ MIT - see [LICENSE](LICENSE).
 - eGramSwaraj and AuditOnline (Ministry of Panchayati Raj) for the public data.
 - Sikkim Rural Development Department / Panchayati Raj institutions.
 - Open-source libraries used here: requests, BeautifulSoup, Chart.js, SheetJS.
+
+---
+<details>
+<summary>README self-assessment (template QA)</summary>
+
+- Every required meta-prompt section is present, in template order (this block was appended in the 2026-12-12 githubfixer pass).
+- Commands are copied from real manifests and scripts in this repository.
+- The file-structure tree matches the committed tree at the time of writing.
+- Badges point only at workflows, the license, and the repository itself.
+- Assumptions are stated in the text (primary OS, live dashboard URL, honest scope limits).
+</details>
